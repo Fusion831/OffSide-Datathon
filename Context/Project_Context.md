@@ -240,3 +240,7 @@ The project succeeds when:
 5. Blending and ensemble strategies are explored.
 6. Domain-driven improvements are investigated.
 7. Average Precision is maximized.
+
+
+
+Best Hyperparameters Found: {'depth': 8, 'learning_rate': 0.1, 'l2_leaf_reg': 5.0, 'bagging_temperature': 1.0} with Validation AP: 0.69607
