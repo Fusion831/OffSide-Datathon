@@ -50,7 +50,7 @@ for fold, (tr_idx, val_idx) in enumerate(skf.split(X_cb, y)):
     X_tr, X_val = X_cb.iloc[tr_idx], X_cb.iloc[val_idx]
     y_tr, y_val = y.iloc[tr_idx], y.iloc[val_idx]
 
-    model = CatBoostClassifier(iterations=2000, learning_rate=0.05, depth=6, eval_metric='PRAUC', random_seed=42, early_stopping_rounds=100, verbose=100)
+    model = CatBoostClassifier(iterations=2000, learning_rate=0.05, depth=6, eval_metric='PRAUC', random_seed=42, early_stopping_rounds=100, verbose=100, task_type='GPU')
     model.fit(X_tr, y_tr, eval_set=(X_val, y_val), cat_features=cat_feature_names, use_best_model=True)
     best_iters.append(model.get_best_iteration())
     p_val = model.predict_proba(X_val)[:,1]
