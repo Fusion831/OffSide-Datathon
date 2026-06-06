@@ -1,0 +1,7 @@
+Metric,Value
+Train Shape,"(1319813, 64)"
+Test Shape,"(565635, 63)"
+Memory Usage (MB),1796.07
+Duplicate Rows,0
+Duplicate appearance_id,0
+Baseline Pos Rate,0.08537724662509007
