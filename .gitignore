@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# CatBoost output directories
+catboost_info/
+
+# Large Model Files
+*.cbm
+*.pkl
+*.joblib
+
+# Competition Data & Submissions
+data/
+*.csv
+artifacts/*.csv
+artifacts/**/*.csv
+candidate_*_submission.csv
+submission.csv
