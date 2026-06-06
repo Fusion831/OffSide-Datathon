@@ -1,0 +1,1845 @@
+home_club_name,Home_Goal_Rate,away_club_name,Away_Goal_Rate
+ Aarhus 1900,1.0,1. FC Slovácko,0.13333333333333333
+1. FC Slovácko,0.09090909090909091,1. Fußball- und Sportverein Mainz 05,0.09105058365758754
+1. Fußball- und Sportverein Mainz 05,0.08395743003547497,1. Fußball-Club Köln,0.09308996088657105
+1. Fußball-Club Köln,0.08408903544929926,1. Fußballclub Heidenheim 1846,0.09083601286173633
+1. Fußballclub Heidenheim 1846,0.093255620316403,1. Fußballclub Union Berlin,0.07854091357213276
+1. Fußballclub Union Berlin,0.08216216216216216,1.FC Kaiserslautern,0.16
+1.CfR Pforzheim,0.1,1.FC Magdeburg,0.15384615384615385
+1.FC Düren,0.0,1.FC Nuremberg,0.09711538461538462
+1.FC Germania Egestorf/Langreder,0.3333333333333333,A.G.S Asteras Tripolis,0.0726010101010101
+1.FC Kaiserslautern,0.15053763440860216,AC Ajaccio,0.09075043630017451
+1.FC Lok Stendal,0.0,AC Carpi,0.07801418439716312
+1.FC Lokomotive Leipzig,0.13636363636363635,AC Horsens,0.08785405664906384
+1.FC Magdeburg,0.11267605633802817,AC Juvenes-Dogana,0.6
+1.FC Nuremberg,0.08658420551855375,AC Lumezzane,0.0
+1.FC Phönix Lübeck,0.2,AC Monza,0.07315233785822021
+1.FC Rielasingen-Arlen,0.18181818181818182,AC Perugia Calcio,0.15
+1.FC Saarbrücken,0.05319148936170213,AC Ponte San Pietro-Isola,0.0
+1.FC Schweinfurt 05,0.17647058823529413,AC Reggiana 1919,0.10256410256410256
+2DROTS Moskau,0.0,AC Renate,0.07692307692307693
+A.G.S Asteras Tripolis,0.07617021276595745,AC Rezzato,0.0
+AB Taarnby,0.2222222222222222,"AC Sparta Praha, a. s.",0.11494252873563218
+AC Ajaccio,0.07502206531332745,AC Tuttocuoio,0.0
+AC Carpi,0.07397959183673469,AC Virtus Acquaviva,0.6666666666666666
+AC Horsens,0.09263050153531217,ACSM Politehnica Iasi,0.0
+AC Juvenes-Dogana,0.18181818181818182,AD Alcorcón,0.0851063829787234
+AC Lumezzane,0.0,ADO '20 Heemskerk,0.375
+AC Monza,0.07900677200902935,ADO Den Haag,0.09338896020539153
+AC Perugia Calcio,0.10526315789473684,AE Ermionidas,0.25
+AC Reggiana 1919,0.0,AE Karaiskakis Artas,0.0
+AC Renate,0.0,AE Sparti,0.19047619047619047
+"AC Sparta Praha, a. s.",0.09795918367346938,AEK Larnaca,0.08280254777070063
+AC Virtus Acquaviva,0.2857142857142857,AEL Kalloni,0.08664627930682976
+ACSM Politehnica Iasi,0.0,AEL Limassol,0.1643835616438356
+AD Alcorcón,0.06349206349206349,AFC Ajax Amsterdam,0.09893088390302665
+AD Ceuta FC,0.18181818181818182,AFC Amsterdam,0.11538461538461539
+AD Fafe,0.0,AFC Fylde,0.18181818181818182
+AD San Juan,0.18181818181818182,AFC Telford United,0.0
+ADO '20 Heemskerk,0.16666666666666666,AFC Wimbledon,0.10714285714285714
+ADO Den Haag,0.0913688469318948,AO Acharnaikos,0.0
+AE Ermionidas,0.2,AO Chania,0.0975609756097561
+AE Sparti,0.058823529411764705,AO Episkopi Rethymnou,0.5
+AEK Larnaca,0.07333333333333333,AO FK Zenit Sankt-Peterburg,0.07676490747087046
+AEL Kalloni,0.07886435331230283,AO Kavala,0.1276595744680851
+AEL Limassol,0.06756756756756757,AO Platanias,0.07254138266796495
+AFC Ajax Amsterdam,0.10134927936215885,AO Trachones Alimou,0.5
+AFC Amsterdam,0.07692307692307693,AO Trikala,0.08333333333333333
+AFC Fylde,0.5,AO Xanthi,0.0711159737417943
+AFC Wimbledon,0.02857142857142857,AOK Kerkyra,0.07703814510097233
+AO Acharnaikos,0.09523809523809523,APO Fostiras,0.16666666666666666
+AO Chania,0.1839080459770115,APO Levadiakos Football Club,0.07515337423312883
+AO FK Zenit Sankt-Peterburg,0.08983050847457627,APOEL Nicosia,0.09090909090909091
+AO Giouchtas,0.0,APS Atromitos Athinon,0.07267318317042074
+AO Kassiopi,0.0,APS Zakynthos,0.1875
+AO Kavala,0.06666666666666667,AS Ardealul Tg. Mures (- 2018),0.0
+AO Platanias,0.07104622871046229,AS Avellino 1912,0.19230769230769232
+AO Trikala,0.09803921568627451,AS Bari,0.11666666666666667
+AO Xanthi,0.06254598969830757,AS Cittadella,0.16417910447761194
+AOK Kerkyra,0.06528189910979229,AS Fokikos Amfissas,0.26666666666666666
+APO Fostiras,0.14285714285714285,AS Giana Erminio,0.0
+APO Levadiakos Football Club,0.074719800747198,AS Gualdo Casacastalda,1.0
+APOEL Nicosia,0.08256880733944955,AS Gubbio 1910,1.0
+APS Atromitos Athinon,0.06851091419926518,AS Nancy-Lorraine,0.07660738714090287
+APS Zakynthos,0.027777777777777776,AS Saint-Étienne,0.0744485294117647
+AS Ardealul Tg. Mures (- 2018),0.2,AS Trencin,0.13953488372093023
+AS Avellino 1912,0.18181818181818182,AS Viterbese Castrense,0.23076923076923078
+AS Bari,0.0,ASD Lanusei Calcio,0.0
+AS Cittadella,0.07142857142857142,ASD Sambenedettese Calcio,1.0
+AS Fokikos Amfissas,0.2,ASD Santhià Calcio,0.0
+AS Korinthos 2006,0.0,ASWH Ambacht,0.25
+AS Nancy-Lorraine,0.08299319727891157,AVS Futebol SAD,0.0823045267489712
+AS Rouvas,0.0,AVV Swift,0.1111111111111111
+AS Saint-Étienne,0.07834101382488479,AZ Picerno,0.0
+AS Trencin,0.12962962962962962,Aalborg BK,0.09313998884551032
+AS Viterbese Castrense,0.0,Aarhus Fremad,0.2
+ASG Nocerina,0.0,Aarhus Gymnastik Forening,0.08925907508702138
+ASV De Dijk,0.4444444444444444,Aberdeen Football Club,0.08141263940520446
+ASWH Ambacht,0.03571428571428571,Académica Coimbra,0.07465900933237617
+AVS Futebol SAD,0.068,Académico Viseu FC,0.10204081632653061
+AVV Swift,0.0,Accrington Stanley,0.11428571428571428
+Aabenraa BK,0.4166666666666667,Achilles '29,0.4444444444444444
+Aabyhöj IF,0.5555555555555556,Adana Demirspor,0.08945686900958466
+Aalborg BK,0.08179897373981286,Adanaspor,0.09717868338557993
+Aalborg Chang,0.2727272727272727,Agrobiznes Volochysk,0.0
+Aalborg Freja IK,0.15,Airdrieonians FC,0.21052631578947367
+Aalholm IF,0.5,Aittitos Spaton,0.0
+Aarhus Fremad,0.19642857142857142,Akademisk Boldklub,0.1875
+Aarhus Gymnastik Forening,0.08393671225529632,Akhisarspor,0.08426005132591959
+Aberdeen Football Club,0.08295454545454546,Akron Togliatti,0.09283819628647215
+Académica Coimbra,0.08414725770097671,Al Ahly FC,0.07692307692307693
+Académico Viseu FC,0.10344827586206896,Al-Ain FC,0.24
+Accrington Stanley,0.125,Al-Hilal Saudi Football Club,0.08571428571428572
+Achilles '29,0.15384615384615385,Alania Vladikavkaz,0.23076923076923078
+Adana Demirspor,0.0888030888030888,Alania-D Vladikavkaz,1.0
+Adanaspor,0.09119496855345911,Alanyaspor,0.08412483039348712
+Agerbaek/Starup,0.36363636363636365,Alashkert Yerevan FC,0.10256410256410256
+Agrobiznes Volochysk,0.07352941176470588,Albacete Balompié,0.0
+Agrotekh Tyshkivka,0.08333333333333333,Albalonga Calcio,0.0
+Agrotikos Asteras,0.047619047619047616,Albion Rovers FC,0.3333333333333333
+Airdrieonians FC,0.08,Aldershot Town,0.3333333333333333
+Aittitos Spaton,0.18181818181818182,Alfreton Town,0.0
+Ajax Amateurs,0.2727272727272727,Algeciras CF,0.2857142857142857
+Akademia Togliatti (-2012),0.0,Algeria,0.1
+Akademisk Boldklub,0.13636363636363635,Alkmaar Zaanstreek,0.09862345356333856
+Akhisarspor,0.08319327731092437,Allmänna Idrottsklubben,0.0703125
+Akron Togliatti,0.07784431137724551,Alloa Athletic FC,0.10344827586206896
+Al Ahly FC,0.14285714285714285,Almere City FC,0.0685785536159601
+Al-Ain FC,0.125,Altay SK,0.06534090909090909
+Al-Hilal Saudi Football Club,0.0,Alvechurch FC,0.0
+Al-Jazira Club,0.2,Amiens SC,0.08032128514056225
+Alania Vladikavkaz,0.06666666666666667,Amkar Perm,0.06787082649151614
+Alanyaspor,0.08981708981708982,Anagennisi Epanomis,0.0
+Alashkert Yerevan FC,0.09375,Anagennisi Giannitson,0.0
+Albacete Balompié,0.11538461538461539,Anagennisi Karditsas,0.2127659574468085
+Albion Rovers FC,0.12121212121212122,Angers Sporting Club de l'Ouest,0.0744006613392119
+Aldershot Town,0.0,Angola,0.0
+Alemannia Aachen,0.16666666666666666,Angusht Nazran,0.0
+Alfreton Town,0.0,Ankaraspor,0.08199643493761141
+Algeciras CF,0.08333333333333333,Annan Athletic FC ,0.16666666666666666
+Algeria,0.05084745762711865,Anorthosis Famagusta,0.2
+Alkmaar Zaanstreek,0.10114598903836572,Antalyaspor,0.0791289348857266
+Alleröd FK,0.375,Anzhi Makhachkala ( -2022),0.08277511961722488
+Allesö GF,1.0,Apollon Larisas,0.16666666666666666
+Allmänna Idrottsklubben,0.14935064935064934,Apollon Limassol,0.13953488372093023
+Alloa Athletic FC,0.15789473684210525,Apollon Paralimniou,0.0625
+Almere City FC,0.08888888888888889,Apollon Pontou,0.08108108108108109
+Almopos Arideas,0.18181818181818182,Apollon Smyrnis,0.06480380499405469
+Altay SK,0.08,Araz-Nakhchivan ,0.15384615384615385
+Alyans Lypova Dolyna,0.13333333333333333,Arbroath FC,0.10714285714285714
+Amiens SC,0.0750256937307297,Arda Kardzhali,0.05555555555555555
+Amkal Moskau,0.5,Arenas Club,0.0
+Amkar Perm,0.06596452328159645,Aris Avatou,0.18181818181818182
+Anagennisi Giannitson,0.0,Aris Limassol,0.16363636363636364
+Anagennisi Karditsas,0.09090909090909091,Aris Thessalonikis,0.0700060350030175
+Anaitasuna FT,0.08333333333333333,Arminia Bielefeld,0.08834355828220859
+Angers Sporting Club de l'Ouest,0.07656801520499593,Arsenal Football Club,0.08566865108174822
+Angola,0.05555555555555555,Arsenal Kyiv,0.08640226628895184
+Angusht Nazran,0.0,Arsenal Tula,0.0827165868524162
+Ankaraspor,0.08394160583941605,Arsenal-Kyivshchyna Bila Tserkva,0.0
+Annan Athletic FC ,0.08333333333333333,Ascoli Calcio,0.1896551724137931
+Anorthosis Famagusta,0.25,Asociația Fotbal Club Botoșani,0.3333333333333333
+Antalyaspor,0.08136539287247746,Asociația Sportivă Fotbal Club Universitatea Cluj,0.0
+Anzhi Makhachkala ( -2022),0.08035276825085742,Association Football Club Bournemouth,0.10098522167487685
+Apollon Kryas Vrysis,0.16666666666666666,Association de la Jeunesse auxerroise,0.08179419525065963
+Apollon Larisas,0.2,Association sportive de Monaco Football Club,0.08905807365439093
+Apollon Limassol,0.09937888198757763,Associazione Calcio Fiorentina,0.08338804990151018
+Apollon Paralimniou,0.19047619047619047,Associazione Calcio Milan,0.08654864578604933
+Apollon Pontou,0.08620689655172414,Associazione Sportiva Roma,0.08207407407407408
+Apollon Smyrnis,0.06515058389674247,Asteras Magoulas,0.2
+Arandina CF,0.17647058823529413,Aston Villa Football Club,0.08230277185501066
+Ararat Moskow (-2020),0.08333333333333333,Astra Giurgiu (- 2024),0.10619469026548672
+Araz-Nakhchivan ,0.05263157894736842,Atalanta Bergamasca Calcio S.p.a.,0.08560431100846805
+Arbroath FC,0.06976744186046512,Athens Kallithea,0.08
+Arda Kardzhali,0.05,Athletic Club Bilbao,0.07573529411764705
+Arenas Club,0.4166666666666667,Athlitiki Enosi Kifisias,0.08695652173913043
+Aris Avatou,0.2222222222222222,Athlitiki Enosi Konstantinoupoleos,0.06755284375680977
+Aris Limassol,0.09259259259259259,Athlitiki Enosi Larisas,0.07430340557275542
+Aris Thessalonikis,0.06920519794499849,Atlètic Club d'Escaldes,0.0
+Arminia Bielefeld,0.05808656036446469,Atlético CP,0.15384615384615385
+Arosa SC,0.17391304347826086,Auchinleck Talbot FC,0.2727272727272727
+Arsenal Football Club,0.09232954545454546,Auckland City FC,0.36
+Arsenal Kyiv,0.08270676691729323,Aurora Pro Patria,0.0
+Arsenal Tula,0.07985143918291551,Avangard Kramatorsk,0.0
+Arsenal-Kyivshchyna Bila Tserkva,0.0,Avangard Kursk,0.14285714285714285
+Ascoli Calcio,0.4,Avarta,0.0
+Asociația Fotbal Club Botoșani,0.0,Ayr United FC,0.1951219512195122
+Asociația Sportivă Fotbal Club Universitatea Cluj,0.11764705882352941,B SAD,0.06623470122390208
+Association Football Club Bournemouth,0.08965882041787887,B36 Tórshavn,0.25806451612903225
+Association de la Jeunesse auxerroise,0.06573181419807186,BATE Borisov,0.15789473684210525
+Association sportive de Monaco Football Club,0.08488249736934408,BFC Daugavpils,0.0
+Associazione Calcio Fiorentina,0.08574592627748774,BK Fremad Amager,0.2727272727272727
+Associazione Calcio Milan,0.08260933588573112,BK Häcken,0.11180124223602485
+Associazione Sportiva Roma,0.09192240880138969,BSC Glasgow,0.2
+Asteras Kesarianis,0.18181818181818182,BVV Barendrecht,0.2222222222222222
+Asteras Magoulas,0.18181818181818182,Bala Town,0.13333333333333333
+Aston Villa Football Club,0.09075700543705563,Balikesirspor,0.1238390092879257
+Astra Giurgiu (- 2024),0.045871559633027525,Balkany Zorya,0.0
+Astur CF,0.18181818181818182,Ballymena United FC,0.3333333333333333
+Atalanta Bergamasca Calcio S.p.a.,0.0896807720861173,Balzan FC,0.0
+Athens Kallithea,0.0665083135391924,Bangor City,0.0
+Athletic Club Bilbao,0.0780205082478823,Barakaldo CF ,0.14285714285714285
+Athlitiki Enosi Kifisias,0.08668730650154799,Barnet FC,0.0
+Athlitiki Enosi Konstantinoupoleos,0.07566862361382909,Barnsley FC,0.20454545454545456
+Athlitiki Enosi Larisas,0.07337095946639302,Barrow AFC,0.5
+Atlètic Club d'Escaldes,0.3333333333333333,Bassano Virtus 55 ST,0.3333333333333333
+Atlètic Sant Just,0.1111111111111111,Bayer 04 Leverkusen Fußball,0.09364341085271317
+Atlético Astorga,0.0,Beerschot AC,0.08361204013377926
+Atlético CP,0.09523809523809523,Beerschot VA,0.09427966101694915
+Atlético Mancha Real,0.05555555555555555,Beitar Jerusalem,0.046511627906976744
+Atlético Palma del Río CF,0.42857142857142855,Benevento Calcio,0.09767441860465116
+Atlético Saguntino,0.0,Benin,0.2
+Atlético Sanluqueño CF,0.38461538461538464,Berner Sport Club Young Boys,0.10734463276836158
+Atlético de Lugones,0.2222222222222222,Beroe Stara Zagora,0.08333333333333333
+Atzeneta UE,0.1,Berwick Rangers FC,0.125
+Auchinleck Talbot FC,0.12,Beşiktaş Jimnastik Kulübü,0.09117698041254983
+Auckland City FC,0.0,Billericay Town,0.0
+Audace Cerignola,0.0,Birkirkara FC,0.15789473684210525
+Avangard Kramatorsk,0.07547169811320754,Birmingham City,0.06349206349206349
+Avangard Kursk,0.07407407407407407,Blackburn Rovers,0.05747126436781609
+Avarta,0.0,Blackpool FC,0.10810810810810811
+Ayr United FC,0.09859154929577464,Bnei Yehuda Tel Aviv,0.09090909090909091
+B SAD,0.07337526205450734,Bo'ness United FC,0.0
+B1908 Amager,0.0,Boavista FC,0.0721043211454871
+B1913 Odense,0.25,Bodrum FK,0.05303030303030303
+B36 Tórshavn,0.05263157894736842,Bohemian Football Club,0.375
+BATE Borisov,0.10454545454545454,"Bohemians Praha 1905, a.s.",0.0
+BFC Dynamo,0.14285714285714285,Boldklubben af 1893,0.2
+BFC Preussen,0.5454545454545454,Bologna Football Club 1909,0.07967131118256521
+BFC Viktoria 89 (- 2013),0.125,Bolton Wanderers,0.022222222222222223
+BK Frem,0.14285714285714285,Bonnyrigg Rose FC,0.11764705882352941
+BK Fremad Amager,0.16494845360824742,Boreham Wood FC,0.07692307692307693
+BK Häcken,0.13548387096774195,Borussia Dortmund,0.0991070121504904
+BK Viktoria,0.36363636363636365,Borussia Verein für Leibesübungen 1900 Mönchengladbach,0.09651427570502714
+BSC Glasgow,0.1111111111111111,Boston United,0.0
+BSC Hastedt,0.4444444444444444,Botev Plovdiv,0.10256410256410256
+BSV Schwarz-Weiß Rehden,0.2222222222222222,Botswana,0.16666666666666666
+BVV Barendrecht,0.15,Brabrand IF,0.3333333333333333
+Bahlinger SC,0.18181818181818182,Bracknell Town,0.0
+Baikal Irkutsk,0.0,Bradford City,0.1282051282051282
+Bala Town,0.4,Bradford Park Avenue,0.0
+Balikesirspor,0.10574018126888217,Braintree Town,0.0
+Balkany Zorya,0.18181818181818182,Brechin City FC,0.2608695652173913
+Ballerup Skovlunde Fodbold,0.14285714285714285,Breidablik Kópavogur,0.17543859649122806
+Ballymena United FC,0.0,Brentford Football Club,0.09335219236209336
+Balzan FC,0.25,Brescia Calcio,0.10180995475113122
+Bangor City,0.0,Brighton and Hove Albion Football Club,0.08518235144095894
+Banks O' Dee FC,0.3333333333333333,Bristol City,0.10416666666666667
+Barakaldo CF ,0.2,Bristol Rovers,0.25
+Barnet FC,0.0,Broke Boys Moscow,0.0
+Barnsley FC,0.06818181818181818,Bromley FC,0.16666666666666666
+Barrow AFC,0.0,Brora Rangers FC,0.18181818181818182
+Bayer 04 Leverkusen Fußball,0.09709803921568627,Broxburn Athletic FC,0.09090909090909091
+Beerschot AC,0.12027491408934708,Brönshöj Boldklub,1.0
+Beerschot VA,0.09295199182839632,Brøndby Idrætsforening,0.09220018034265104
+Beitar Jerusalem,0.125,Buckie Thistle FC,0.36363636363636365
+Beith Juniors FC,0.0,Budapest Honvéd FC,0.07692307692307693
+Benevento Calcio,0.08374384236453201,Buducnost Podgorica,0.1111111111111111
+Benin,0.07692307692307693,Bukovyna Chernivtsi,0.0
+Bergantiños FC,0.125,Burgos CF,0.0
+Berliner AK 07,0.0,Burkina Faso,0.09090909090909091
+Berner Sport Club Young Boys,0.09869646182495345,Burnley Football Club,0.08530528775927548
+Beroe Stara Zagora,0.08333333333333333,Bursaspor,0.0874946649594537
+Berwick Rangers FC,0.3333333333333333,Burton Albion,0.08
+Beşiktaş Jimnastik Kulübü,0.09298618490967056,Bury FC,0.0
+Biolog-Novokubansk Progress,0.0,CD Alcoyano,0.1
+Birkirkara FC,0.08333333333333333,CD Castellón,0.25
+Birmingham City,0.1308411214953271,CD Cova Piedade,0.15
+Blackburn Rovers,0.11382113821138211,CD Ebro,0.0
+Blackburn United FC,1.0,CD Eldense,0.0
+Blackpool FC,0.12857142857142856,CD Feirense,0.0673758865248227
+Blau-Weiß Lohne,0.3333333333333333,CD Guijuelo,0.2727272727272727
+Blauw Geel '38 / Jumbo,0.17391304347826086,CD Laredo,1.0
+Bnei Yehuda Tel Aviv,0.0967741935483871,CD Leganés,0.07339878447872837
+Bo'ness United FC,0.6666666666666666,CD Lugo,0.1111111111111111
+Boavista FC,0.07188868848234992,CD Mafra,0.13333333333333333
+Bodrum FK,0.06188118811881188,CD Mirandés,0.05660377358490566
+Bohemian Football Club,0.06666666666666667,CD Numancia,0.07692307692307693
+"Bohemians Praha 1905, a.s.",1.0,CD Ourense,1.0
+Boldklubben Marienlyst,0.2558139534883721,CD Tenerife,0.16666666666666666
+Boldklubben Skjold,0.0,CD Toledo,0.0
+Boldklubben Stjernen 1968,0.5,CD Trofense,0.17142857142857143
+Boldklubben Union,0.09090909090909091,CE L'Hospitalet,0.0
+Boldklubben Vestkysten Oksböl,0.2727272727272727,CE Sabadell FC,0.18181818181818182
+Boldklubben af 1893,0.09195402298850575,CF Fuenlabrada,0.0
+Bologna Football Club 1909,0.07810026385224274,CF Lorca Deportiva,0.0
+Bolton Wanderers,0.10869565217391304,CF Os Belenenses,0.07835820895522388
+Bonner SC,0.23076923076923078,CF Rayo Majadahonda,0.0
+Bonnyrigg Rose FC,1.0,CF Reus Deportiu,0.1
+Boreham Wood FC,0.14285714285714285,CF União Madeira (-2021),0.09547738693467336
+Borussia Dortmund,0.09853249475890985,CF Villanovense,0.21052631578947367
+Borussia Verein für Leibesübungen 1900 Mönchengladbach,0.0963899578522998,CP Cacereño,0.0
+Boston United,0.0,CS Fola Esch,0.21428571428571427
+Botev Plovdiv,0.08108108108108109,CS Marítimo,0.08376833209047974
+Botswana,0.0,CSF Speranta Nisporeni (- 2021),0.0
+Brabrand IF,0.06382978723404255,CSKA 1948,0.5
+Brackley Town,0.0,CSKA-Sofia,0.058823529411764705
+Bradford City,0.0625,CVV de Jodan Boys,0.2222222222222222
+Braintree Town,0.0,Caernarfon Town,0.25
+Brechin City FC,0.16666666666666666,Cagliari Calcio,0.08204397394136807
+Bredballe IF,0.0,Calcio Como,0.07944915254237288
+Breidablik Kópavogur,0.11320754716981132,Calcio Padova,0.10526315789473684
+Bremer SV,0.32558139534883723,Caledonian Braves FC,0.0
+Brentford Football Club,0.09073900841908325,Cambridge United,0.04878048780487805
+Brescia Calcio,0.08226221079691516,Cameroon,0.05263157894736842
+Brighton and Hove Albion Football Club,0.07995735607675906,Cardiff City,0.08932714617169374
+Bristol City,0.05263157894736842,Cardiff Metropolitan University,0.0
+Bristol Rovers,0.125,Carlisle United,0.10714285714285714
+Bromley FC,0.2222222222222222,Carrarese Calcio 1908,0.1
+Brora Rangers FC,0.0,Casa Pia Atlético Clube,0.07165504121750159
+Broxburn Athletic FC,0.2,Casertana FC,0.26666666666666666
+Brönshöj Boldklub,0.11538461538461539,Catania FC,0.08385481852315395
+Brøndby Idrætsforening,0.08861351414542903,Cercle Brugge Koninklijke Sportvereniging,0.08263264714409974
+Budapest Honvéd FC,0.21428571428571427,Cesena FC,0.09957627118644068
+Buducnost Podgorica,0.16666666666666666,Chaika Peschanokopskoe,0.5
+Bukovyna Chernivtsi,0.1111111111111111,Charlton Athletic,0.0
+Burgos CF,0.0625,Chayka Petropavlivska Borshchagivka,0.0
+Burkina Faso,0.09090909090909091,Chelsea Football Club,0.0876089752751179
+Burnley Football Club,0.07966151152611614,Cheltenham Town,0.2
+Bursaspor,0.08301567132570944,Cherno More Varna,0.2
+Burton Albion,0.041666666666666664,Chernomorets Novorossijsk,0.0
+Bury FC,0.2,Chertanovo Moscow,0.75
+CA Cirbonero,0.0,Chesham United,0.0
+CD Alcoyano,0.14925373134328357,Chester FC,0.0
+CD Algar,0.42857142857142855,Chesterfield FC,0.38095238095238093
+CD Arenteiro,0.13157894736842105,Chichester City,0.0
+CD Arnedo,0.09090909090909091,Chievo Verona,0.07633587786259542
+CD Atlético Baleares,0.07407407407407407,Chikhura Sachkhere,0.1
+CD Atlético Paso,0.0,Chippenham Town ,0.0
+CD Autol,0.25,Chorley FC,1.0
+CD Badajoz,0.08,Chornomorets Odesa,0.08208020050125313
+CD Becerril,0.3333333333333333,Civil Service Strollers FC,1.0
+CD Boiro,0.16666666666666666,Clachnacuddin FC,0.0
+CD Buñol,0.13636363636363635,Clermont Foot 63,0.07210300429184549
+CD Cantolagua,0.2,Cliftonville FC,0.125
+CD Cardassar,0.2222222222222222,Club Atlético Boca Juniors,0.11764705882352941
+CD Castellón,0.058823529411764705,Club Atlético Osasuna,0.07847533632286996
+CD Cayón,0.14285714285714285,Club Atlético River Plate,0.08
+CD Cazalegas,0.21428571428571427,Club Atlético San Lorenzo de Almagro,0.1
+CD Cieza,0.0,Club Atlético de Madrid S.A.D.,0.07723358449946179
+CD Coria,0.3,Club Brugge Koninklijke Voetbalvereniging,0.0919008875739645
+CD Cova Piedade,0.0,Club Football Estrela da Amadora,0.059033989266547404
+CD Covadonga,0.0,Club Internacional de Fútbol Miami,0.047619047619047616
+CD Diocesano,0.07142857142857142,Club Lleida Esportiu,0.20588235294117646
+CD Ebro,0.15789473684210525,Club Polideportivo El Ejido,0.0
+CD El Álamo,0.125,Club Tigres UANL Sinergia Deportiva S.A. de C.V.,0.09090909090909091
+CD Eldense,0.08333333333333333,Club de Fútbol Monterrey Rayados A.C.,0.045454545454545456
+CD Estepona FS,0.18181818181818182,Clube Desportivo Nacional,0.08365019011406843
+CD Extremadura 1924,0.21052631578947367,Clube Desportivo Santa Clara,0.07168587896253602
+CD Feirense,0.07846556233653008,Clube Desportivo de Tondela,0.08425797503467407
+CD Fuentes,0.125,Clube Oriental Lissabon,0.22727272727272727
+CD Getxo,0.25,Clube de Regatas do Flamengo,0.041666666666666664
+CD Guadalajara,0.15384615384615385,Clyde FC,0.08333333333333333
+CD Guijuelo,0.2,Clydebank FC,0.125
+CD Gévora,0.3,Coalville Town,0.0
+CD Hernán Cortés,0.36363636363636365,Colchester United,0.1111111111111111
+CD Huracán Melilla,0.18181818181818182,Coleraine FC,0.0
+CD Ibiza Islas Pitiusas,0.25,Comoros,0.05263157894736842
+CD Laguna,0.2222222222222222,Connah's Quay Nomads,0.0
+CD Lealtad,0.0,Cork City FC,0.0625
+CD Leganés,0.06676272814601344,Corvinul Hunedoara,0.1111111111111111
+CD Lugo,0.08695652173913043,Cosenza Calcio,0.1016949152542373
+CD Mafra,0.05,Cove Rangers FC,0.14893617021276595
+CD Manacor,0.125,Coventry City,0.17391304347826086
+CD Marchamalo,0.0,Cowdenbeath FC,0.0
+CD Mensajero,0.3333333333333333,Crawley Town,0.2903225806451613
+CD Mirandés,0.09722222222222222,Cray Valley Paper Mills,0.0
+CD Móstoles URJC,0.0,Crewe Alexandra,0.0
+CD Numancia,0.12121212121212122,Crusaders FC,0.15384615384615385
+CD Ourense,1.0,Crystal Palace Football Club,0.0825964252116651
+CD Palencia Cristo Atlético,0.2,Cultural Leonesa,0.16666666666666666
+CD Peña Azagresa,0.0,Cádiz CF,0.06795580110497237
+CD Quintanar de la Orden,0.3,Córdoba CF,0.07971014492753623
+CD Quintanar del Rey,0.15,DAC Dunajska Streda,0.13636363636363635
+CD Ribadumia,0.2,DVS '33 Ermelo,0.07692307692307693
+CD Rincón,0.09090909090909091,Dacia Chisinau,0.14285714285714285
+CD San Roque de Lepe,0.13043478260869565,Dagenham & Redbridge FC,0.3
+CD Sant Jordi,0.14285714285714285,Dalstroyindustriya Komsomolsk-na-Amure,0.0
+CD Santa Amalia,0.42857142857142855,Dalum IF,1.0
+CD Tenerife,0.07142857142857142,Darlington FC,0.0
+CD Teruel,0.5,Darvel FC,1.0
+CD Toledo,0.2,De Graafschap Doetinchem,0.10985915492957747
+CD Trofense,0.0,De Treffers,0.2608695652173913
+CD Tropezón,0.0,Debreceni VSC,0.22857142857142856
+CD Tudelano,0.08333333333333333,Delfino Pescara 1936,0.0963302752293578
+CD Utrillas,0.1111111111111111,Delin Izhevsk,0.0
+CD Valle de Egüés,0.125,Democratic Republic of the Congo,0.047619047619047616
+CD Varea,0.0,Denizlispor,0.09247027741083223
+CD Villa de Fortuna,0.2,Deportivo Alavés S. A. D.,0.07744458930899609
+CD Villamuriel,0.1,Deportivo de La Coruña,0.08286731062531774
+CD Yuncos,0.25,Derby County,0.14457831325301204
+CD l’Alcora,0.2,Derry City,0.24
+CDA Navalcarnero,0.16129032258064516,Desna Chernigiv,0.08690614136732329
+CE Andratx,0.08,Desportivo Aves (- 2020),0.08477666362807658
+CE Atlètic Lleida,0.0,Deveronvale FC,0.0
+CE Constància,0.3333333333333333,Diagoras Rodou,0.0
+CE Europa,0.07142857142857142,Dijon FCO,0.07710144927536232
+CE L'Hospitalet,0.4166666666666667,Dinamo Batumi,0.05
+CE Sabadell FC,0.25,Dinamo Bryansk,0.0
+CF Badalona,0.0,Dinamo Makhachkala,0.06828703703703703
+CF Badalona Futur,0.0,Dinamo Minsk,0.12
+CF Fuenlabrada,0.08823529411764706,Dinamo St. Petersburg (-2018),0.18181818181818182
+CF Illueca,0.0,Dinamo Stavropol,0.0
+CF Independiente Alicante,0.2222222222222222,Dinamo Tbilisi,0.11764705882352941
+CF Inter de Valdemoro,0.4,Dinamo-Auto Tiraspol (-2024),0.0
+CF Intercity,0.1111111111111111,Dinaz Vyshgorod,0.0
+CF La Nucía,0.16666666666666666,Diósgyőri VTK,0.2
+CF Lorca Deportiva,0.26666666666666666,Djurgårdens Idrottsförening,0.09090909090909091
+CF Os Belenenses,0.07252747252747253,Dnipro Dnipropetrovsk (-2020),0.07871569135163128
+CF Panadería Pulido,0.25,Doncaster Rovers,0.16981132075471697
+CF Rayo Majadahonda,0.3076923076923077,Doxa Dramas,0.0
+CF Reus Deportiu,0.125,Drogheda United FC,0.0
+CF San Agustín,0.0,Dumbarton FC,0.16666666666666666
+CF Talavera de la Reina,0.18181818181818182,Dunav Ruse,0.0
+CF Tardienta,0.4444444444444444,Dundalk FC,0.11538461538461539
+CF União Madeira (-2021),0.07653061224489796,Dundee Football Club,0.08193456614509247
+CF Villanovense,0.038461538461538464,Dundee United Football Club,0.0880281690140845
+CF Vimenor,0.0,Dunfermline Athletic FC,0.10526315789473684
+CFJ Mollerussa,0.2222222222222222,Dunipace FC,0.0
+CP Cacereño,0.09433962264150944,Dynamo Brest,0.0625
+CP Parla Escuela - Fair Play,0.0,EA Guingamp,0.07933104631217838
+CS Fola Esch,0.2631578947368421,EHC Hoensbroek,0.0
+CS Marítimo,0.07334481909918779,ESTAC Troyes,0.09413663259817107
+CSF Speranta Nisporeni (- 2021),0.0,ETO FC,0.13043478260869565
+CSKA 1948,0.0,East Fife FC,0.125
+CSKA-Sofia,0.125,East Kilbride FC,0.14285714285714285
+CSV Apeldoorn,0.1111111111111111,East Stirlingshire FC,0.0
+Caernarfon Town,0.2727272727272727,Eastleigh FC,0.0
+Cagliari Calcio,0.08585121900395916,Ebbsfleet United,0.0
+Calcio Como,0.07231638418079096,Edinburgh City FC,0.07692307692307693
+Calcio Padova,0.14285714285714285,Egaleo FC,0.22727272727272727
+Cambridge United,0.09090909090909091,Eginiakos,0.15151515151515152
+Cameroon,0.0967741935483871,Egypt,0.0
+Cardiff City,0.088348271446863,Eindhovense Voetbalvereniging Philips Sport Vereniging,0.10648367250354945
+Carlisle United,0.1724137931034483,Eintracht Braunschweig,0.09041095890410959
+Carrarese Calcio 1908,0.0,Eintracht Frankfurt Fußball AG,0.08994620040349698
+Casa Pia Atlético Clube,0.06172839506172839,Elazigspor,0.09777777777777778
+Casertana FC,0.0,Elche Club de Fútbol S.A.D.,0.07885581754928489
+Catania FC,0.08585858585858586,Elgin City FC,0.1875
+Caudal Deportivo,0.0,Ellas Syros,0.13636363636363635
+Cercle Brugge Koninklijke Sportvereniging,0.08287769784172662,Energiya Nova Kakhovka,0.0
+Cesena FC,0.07733333333333334,Enisey Krasnoyarsk,0.09264305177111716
+Chaika Peschanokopskoe,0.06060606060606061,Eolikos Mytilinis,0.125
+Charlton Athletic,0.09523809523809523,Epicentr Dunaivtsi,0.07692307692307693
+Chayka Petropavlivska Borshchagivka,0.2222222222222222,Equatorial Guinea,0.09090909090909091
+Chelmsford City,0.0,Ermis Aradippou,0.0
+Chelsea Football Club,0.09240362811791383,Erzurumspor FK,0.08496732026143791
+Cheltenham Town,0.2,Esbjerg fB,0.09
+Chemnitzer FC,0.1724137931034483,Eskisehirspor,0.0845808383233533
+Cherno More Varna,0.05263157894736842,Esperance Tunis,0.16666666666666666
+Chernomorets Novorossijsk,0.14705882352941177,Ethnikos Gazoros,0.14285714285714285
+Chertanovo Moscow,0.18181818181818182,Europa FC,0.2857142857142857
+Chesterfield FC,0.125,Everton Football Club,0.08238891887030042
+Chiclana CF,0.22727272727272727,Excelsior Maassluis,0.3
+Chievo Verona,0.07349177330895795,Excelsior Rotterdam,0.09406809406809406
+Chikhura Sachkhere,0.05263157894736842,Exeter City,0.3333333333333333
+Chorley FC,0.07692307692307693,Extremadura UD,0.0
+Chornomorets Odesa,0.06897627965043696,Eyüp Spor Kulübü,0.07526881720430108
+Ciudad Lucena,0.25,F.C.V. Farul Constanța SA,0.2777777777777778
+Civil Service Strollers FC,0.3333333333333333,F91 Dudelange,0.25925925925925924
+Clermont Foot 63,0.0641025641025641,FC Admira Wacker Mödling,0.4
+Cliftonville FC,0.14814814814814814,FC Aktobe,0.11320754716981132
+Club Atlético Antoniano,0.16666666666666666,FC Andorra,0.3333333333333333
+Club Atlético Boca Juniors,0.0625,FC Ararat Yerevan,0.0
+Club Atlético Osasuna,0.07308248914616498,FC Ararat-Armenia ,0.1
+Club Atlético River Plate,0.1111111111111111,FC Astana,0.13793103448275862
+Club Atlético de Madrid S.A.D.,0.07437673130193906,FC Ballkani,0.25
+Club Brugge Koninklijke Voetbalvereniging,0.09868421052631579,FC Baník Ostrava a.s.,0.07608695652173914
+Club Football Estrela da Amadora,0.0743362831858407,FC Basel 1893 AG,0.12155963302752294
+Club Internacional de Fútbol Miami,0.06060606060606061,FC Bayern München,0.09893895549124983
+Club Lleida Esportiu,0.20512820512820512,FC Bruno's Magpies,0.2777777777777778
+Club Portugalete,0.12,FC Cartagena,0.04
+Club de Futbol América S. A. de C. V.,0.07692307692307693,FC Chernigiv,0.0
+Club de Fútbol Cruz Azul S.A. de C.V.,0.2222222222222222,FC Crotone,0.10220768601798855
+Club de Fútbol Monterrey Rayados A.C.,0.12,FC Den Bosch,0.2
+Clube Desportivo Nacional,0.08034026465028356,FC Differdange 03,0.09090909090909091
+Clube Desportivo Santa Clara,0.06921331316187594,FC Dila Gori,0.08695652173913043
+Clube Desportivo de Tondela,0.07810271041369472,FC Dinamo City,0.20833333333333334
+Clube Oriental Lissabon,0.07692307692307693,FC Dordrecht,0.09701492537313433
+Clube de Regatas do Flamengo,0.10638297872340426,FC Drita,0.04
+Clyde FC,0.15,FC Eindhoven,0.10344827586206896
+Colchester United,0.1111111111111111,FC Emmen,0.0994277539341917
+Coleraine FC,0.07692307692307693,FC Empoli,0.08209839952578542
+Comillas CF,0.2727272727272727,FC Energie Cottbus,0.2222222222222222
+Comoros,0.0,FC Erzgebirge Aue,0.1111111111111111
+Connah's Quay Nomads,0.16666666666666666,FC Flora Tallinn,0.07692307692307693
+Cork City FC,0.16666666666666666,FC Girondins Bordeaux,0.08331216662433324
+Coruxo FC,0.0,FC Gomel,0.2608695652173913
+Corvinul Hunedoara,0.0,FC Halifax Town,0.0
+Cosenza Calcio,0.18181818181818182,FC Hansa Rostock,0.16666666666666666
+Cove Rangers FC,0.0,FC Hegelmann,0.0
+Coventry City,0.10204081632653061,FC Helsingör,0.08852459016393442
+Cowdenbeath FC,0.21052631578947367,FC Honka,0.23076923076923078
+Crawley Town,0.08,FC Ingolstadt 04,0.07629427792915532
+Cray Valley Paper Mills,0.0,FC Inter Turku,0.08333333333333333
+Crewe Alexandra,0.0,FC Khimki (-2025),0.0891891891891892
+Crusaders FC,0.18181818181818182,FC Koper,0.29411764705882354
+Crystal Palace Football Club,0.07789432789432789,FC Kosice,0.0
+Cultural Leonesa,0.13333333333333333,FC Lahti,0.0
+Cumbernauld Colts FC,0.0,FC Lisne,0.0
+Curzon Ashton,0.0,FC Llapi,0.4
+Cádiz CF,0.06967213114754098,FC Locomotive Tbilisi,0.09090909090909091
+Córdoba CF,0.07093821510297482,FC Luftëtari (- 2020),0.0
+DAC Dunajska Streda,0.10526315789473684,FC Lugano,0.10377358490566038
+DVS '33 Ermelo,0.2777777777777778,FC Lusitanos,0.25
+Dacia Chisinau,0.0,FC Luzern,0.0958904109589041
+Dagdiesel Kaspijsk,0.0,FC Malisheva,0.5
+Dagenham & Redbridge FC,0.0,FC Milsami Orhei,0.08823529411764706
+Dalkeith Thistle FC,0.0,FC Minaj,0.07650273224043716
+Dalum IF,0.13636363636363635,FC Noah Yerevan,0.09090909090909091
+Darvel FC,0.0,FC Oleksandriya,0.0749075215782984
+Daugava Daugavpils,0.0,FC Orenburg,0.0825185764567853
+De Graafschap Doetinchem,0.1115819209039548,FC Pasching,0.09090909090909091
+De Treffers,0.10606060606060606,FC Pavia 1911,0.05555555555555555
+Debreceni VSC,0.25,FC Paços de Ferreira,0.07615446934917634
+Delfino Pescara 1936,0.08877284595300261,FC Penafiel,0.10822510822510822
+Delin Izhevsk,0.0,FC Petrocub Hincesti,0.06666666666666667
+Democratic Republic of the Congo,0.125,FC Prishtina,0.0
+Dengoff Denykhivka,0.0,FC Pro Vercelli 1892,0.25
+Denizlispor,0.07470511140235911,FC Progrès Niederkorn,0.15789473684210525
+Deportiva Minera,0.18181818181818182,FC Pyunik Yerevan,0.1724137931034483
+Deportivo Alavés S. A. D.,0.0667739340305712,FC RFS,0.11494252873563218
+Deportivo Murcia FC,0.2,FC Roskilde,0.16666666666666666
+Deportivo de La Coruña,0.08181818181818182,FC Rubin Kazan,0.07389487574224764
+Derby County,0.16666666666666666,FC Rukh Lviv,0.07056798623063683
+Derry City,0.19230769230769232,FC Samtredia,0.0
+Desna Chernigiv,0.06899902818270165,FC Santa Coloma,0.08333333333333333
+Desportivo Aves (- 2020),0.08388312912346843,FC Saxan Ceadir-Lunga,0.0
+Deveronvale FC,0.5,FC Schalke 04,0.0935374149659864
+Diagoras Rodou,0.0,FC Shakhtar Donetsk,0.09333333333333334
+Dijon FCO,0.08091853471842538,FC Sheriff Tiraspol,0.13875598086124402
+Dinamo Barnaul,0.13333333333333333,FC Shirak Gyumri,0.0
+Dinamo Batumi,0.09523809523809523,FC Shkupi,0.13333333333333333
+Dinamo Bryansk,0.20833333333333334,FC Sion,0.075
+Dinamo Makhachkala,0.06809583858764187,FC Slovan Liberec,0.1411042944785276
+Dinamo Minsk,0.059322033898305086,FC Sochaux-Montbéliard,0.08791208791208792
+Dinamo St. Petersburg,0.0,FC Spaeri Tbilisi,0.09090909090909091
+Dinamo St. Petersburg (-2018),0.18181818181818182,FC St. Gallen 1879,0.15476190476190477
+Dinamo Stavropol,0.36363636363636365,FC Südtirol,0.08823529411764706
+Dinamo Tbilisi,0.14035087719298245,FC Ternopil ( -2018),0.08333333333333333
+Dinamo Vladivostok,0.0,FC Thun,0.18421052631578946
+Dinaz Vyshgorod,0.07692307692307693,FC Tosno (-2018),0.08533333333333333
+Diósgyőri VTK,0.3076923076923077,FC Trinity Zlin,0.1111111111111111
+Djurgårdens Idrottsförening,0.16129032258064516,FC Tyumen,0.125
+Dnipro Dnipropetrovsk (-2020),0.08337758895379713,FC UNA Strassen,0.08333333333333333
+Doncaster Rovers,0.1,FC Ulisses Yerevan,0.0
+Dover Athletic,0.25,FC Urartu Yerevan,0.2631578947368421
+Doxa Kranoulas,0.0,FC Vaduz,0.1276595744680851
+Drogheda United FC,0.0,FC Vaslui,0.17647058823529413
+Druzhba Maikop,0.0,FC Verbroedering Denderhoutem Denderleeuw Eendracht Hekelgem,0.0950965824665676
+Dulwich Hamlet,0.0,FC Vestsjaelland,0.0954356846473029
+Dumbarton FC,0.1206896551724138,"FC Viktoria Plzeň, a.s.",0.12408759124087591
+Dunav Ruse,0.0,FC Vitebsk,0.0
+Dunbar United FC,0.0,FC Vizela,0.07952622673434856
+Dundalk FC,0.1956521739130435,FC Zestafoni,0.0
+Dundee Football Club,0.08610954263128176,FC Zimbru Chisinau,0.24074074074074073
+Dundee United Football Club,0.09180327868852459,FC Zorya Lugansk,0.08048561151079137
+Dunfermline Athletic FC,0.06557377049180328,FC Zürich,0.1111111111111111
+Dunipace FC,1.0,FCI Levadia,0.10714285714285714
+Dynamo Brest,0.1111111111111111,FCI Tallinn,0.125
+Döllefjelde-Musse IF,0.0,FH Hafnarfjördur,0.24
+EA Guingamp,0.0740578439964943,FK Armavir,0.0
+EB/Streymur,0.0,FK Atlantas Klaipeda (-2020),0.0
+EG El Palmar CF,0.2,FK Auda,0.0
+ESTAC Troyes,0.06751727804359384,FK Baltika,0.06659012629161883
+ETO FC,0.09090909090909091,FK Banga Gargzdai,0.23076923076923078
+EVV Echt,0.125,FK Borac Banja Luka,0.05
+East Fife FC,0.0,FK Celik Niksic,0.4
+East Kilbride FC,0.11764705882352941,FK Chelyabinsk,0.5
+East Stirlingshire FC,0.0,FK Daugava Riga,0.4444444444444444
+Eastleigh FC,0.0,FK Decic Tuzi,0.23076923076923078
+Edinburgh City FC,0.0,FK Dinamo Moskva,0.08798466126970601
+Egaleo FC,0.16666666666666666,FK Dolgoprudnyi,0.0
+Egeas Plomariou,1.0,FK Domodedovo (-2017),0.0
+Egen UI,0.36363636363636365,FK Ekranas Panevezys (- 2014),0.42857142857142855
+Eginiakos,0.14864864864864866,FK Haugesund,0.0
+Egypt,0.1,FK Jablonec a.s.,0.18181818181818182
+Eindhovense Voetbalvereniging Philips Sport Vereniging,0.11045111574891636,FK Jagodina,0.1
+Eintracht Braunschweig,0.09090909090909091,FK Jelgava,0.0
+Eintracht Frankfurt Fußball AG,0.09561208809970975,FK Karpaty Lviv,0.06797583081570997
+Eintracht Norderstedt,0.11764705882352941,FK Kauno Zalgiris,0.1111111111111111
+Elazigspor,0.07111111111111111,FK Keshla,0.0967741935483871
+Elche Club de Fútbol S.A.D.,0.07107843137254902,FK Kolos Kovalivka,0.06591722023505366
+Elgin City FC,0.12121212121212122,FK Krasnodar,0.08622908622908623
+Ellas Syros,0.18181818181818182,FK Kruoja Pakruojis (-2015),0.6666666666666666
+Energiya Nova Kakhovka,1.0,FK Kryvbas Kryvyi Rig,0.07825567502986858
+Energomash Belgorod (-2018),0.1,FK Kudrivka-1,0.08709677419354839
+Enerhiya Mykolaiv,0.36363636363636365,FK Kukësi,0.047619047619047616
+Enisey Krasnoyarsk,0.09067357512953368,FK Liepaja,0.0
+Eolikos Mytilinis,0.18181818181818182,FK Mariupol,0.08221797323135756
+Epicentr Dunaivtsi,0.09146341463414634,FK Minsk,0.13636363636363635
+Equatorial Guinea,0.07142857142857142,"FK Mladá Boleslav, a.s.",0.19230769230769232
+Ermis Amynteou,0.0,FK Mornar Bar,0.05555555555555555
+Ermis Aradippou,1.0,FK Nizhny Novgorod,0.07613390928725702
+Erzurumspor FK,0.08203125,FK Obolon Kyiv,0.06712062256809338
+Esbjerg fB,0.08596491228070176,FK Panevezys,0.0
+Eskisehirspor,0.09005083514887437,FK Partizani,0.15384615384615385
+Esperance Tunis,0.15384615384615385,FK Polissya Zhytomyr,0.06854460093896714
+Ethnikos Gazoros,0.1111111111111111,FK Poltava (-2018),0.2
+Ethnikos Piraeus,0.1,FK Qabala,0.09900990099009901
+Ethnikos Sidirokastrou,0.0,FK Radnik Bijeljina,0.0
+Europa FC,0.0,FK Radnički 1923 Kragujevac,0.04
+Everton Football Club,0.08618917066483893,FK Riteriai,0.09090909090909091
+Excelsior '31 Rijssen,0.21875,FK Rostov,0.08156380234173446
+Excelsior Maassluis,0.12121212121212122,FK Sarajevo,0.125
+Excelsior Rotterdam,0.10045029442327676,FK Senica (- 2022),1.0
+Exeter City,0.13580246913580246,FK Sevastopol (- 2014),0.10204081632653061
+Extremadura UD,0.0,FK Sfîntul Gheorghe Suruceni (- 2023),0.0
+Eyüp Spor Kulübü,0.08677098150782361,FK Sochi,0.07890961262553801
+F.C.V. Farul Constanța SA,0.07692307692307693,FK Spartak Moskva,0.08229284903518728
+F91 Dudelange,0.1320754716981132,FK Spartaks Jurmala,0.5
+FA 2000,0.375,FK Suduva Marijampole,0.05263157894736842
+FC 08 Homburg,0.047619047619047616,FK Sutjeska Niksic,0.2222222222222222
+FC 08 Villingen,0.16666666666666666,FK TransINVEST,0.0
+FC Admira Wacker Mödling,0.3333333333333333,FK Tuzla City,0.09090909090909091
+FC Aktobe,0.06779661016949153,FK Ufa,0.06208512299882858
+FC Andorra,0.12,FK Velez Mostar,0.0
+FC Ararat Yerevan,1.0,FK Zalgiris Vilnius,0.10638297872340426
+FC Ararat-Armenia ,0.10256410256410256,FK Zeljeznicar Sarajevo,0.12
+FC Astana,0.09333333333333334,FK Zeta Golubovac,0.4
+FC Ballkani,0.2,FSC Mariupol,0.0
+FC Baník Ostrava a.s.,0.08333333333333333,FSV Frankfurt,0.21052631578947367
+FC Basel 1893 AG,0.0776255707762557,Fakel Voronezh,0.05975395430579965
+FC Bayern München,0.10905968226706741,Falkirk Football & Athletic Club,0.06993006993006994
+FC Bruno's Magpies,0.3125,Fatih Karagümrük Sportif Faaliyetler San. Tic. A.Ş.,0.0862533692722372
+FC Carl Zeiss Jena,0.15,Fenerbahçe Spor Kulübü,0.08154791562863312
+FC Cartagena,0.16216216216216217,Feralpisalò,0.15151515151515152
+FC Cherepovets,0.0,Ferencvárosi TC,0.09887005649717515
+FC Chernigiv,0.08695652173913043,Feyenoord Rotterdam,0.1
+FC Crotone,0.0897119341563786,Fleetwood Town,0.07317073170731707
+FC Den Bosch,0.15384615384615385,Floriana FC,0.45454545454545453
+FC Differdange 03,0.027777777777777776,Fluminense Football Club,0.07407407407407407
+FC Dila Gori,0.04838709677419355,Fodbold Club Fredericia,0.15202702702702703
+FC Dinamo City,0.045454545454545456,Fodbold Club Midtjylland,0.09400196656833824
+FC Djursland,0.3,Fodbold Club Nordsjælland,0.09235591994212684
+FC Dordrecht,0.0893854748603352,Foggia Calcio,0.24
+FC Drita,0.08196721311475409,Football Club Groningen,0.09119696010132995
+FC Eindhoven,0.13953488372093023,Football Club Internazionale Milano S.p.A.,0.08313953488372093
+FC Emmen,0.10082768999247554,Football Club København,0.08647058823529412
+FC Empoli,0.07226683137739345,Football Club Lausanne-Sport,0.06818181818181818
+FC Energie Cottbus,0.16842105263157894,Football Club Lorient-Bretagne Sud,0.08708311275807305
+FC Erzgebirge Aue,0.1206896551724138,Football Club Twente,0.09387672343876724
+FC Flora Tallinn,0.19230769230769232,Football Club Utrecht,0.1007532956685499
+FC Girondins Bordeaux,0.08181116542320556,Football Club Volendam,0.08934426229508197
+FC Gomel,0.1,Football Club de Metz,0.07430997876857749
+FC Graesrödderne,0.2857142857142857,Football Club de Nantes,0.07407407407407407
+FC Gütersloh,0.2727272727272727,Forest Green Rovers ,0.08333333333333333
+FC Haka,0.0,Forfar Athletic FC,0.1
+FC Halifax Town,0.0,Formartine United FC,0.16666666666666666
+FC Hansa Rostock,0.2,Fort William FC,1.0
+FC Hegelmann,0.16666666666666666,Forte Taganrog,0.3333333333333333
+FC Helsingör,0.057692307692307696,Fortuna Düsseldorf,0.09018567639257294
+FC Honka,0.0,Fortuna Sittardia Combinatie,0.08754086451144207
+FC Ingolstadt 04,0.09558823529411764,Fotbal Club CFR 1907 Cluj SA,0.08256880733944955
+FC Inter Turku,0.125,Fotbal Club Petrolul Ploiești,0.25
+FC Kalundborg,0.5714285714285714,Fotbal Club Rapid 1923 SA,0.09090909090909091
+FC Khimki (-2025),0.07964601769911504,Fotballklubben Bodø/Glimt,0.11392405063291139
+FC Kolomna,0.0,Fram Reykjavík,0.0
+FC Koper,0.1875,Fraserburgh FC,0.23076923076923078
+FC Kosice,0.0,Fredrikstad Fotballklubb,0.044444444444444446
+FC Kulykiv-Bilka,0.16666666666666666,Frosinone Calcio,0.09419152276295134
+FC Leningradets ,0.1111111111111111,Fudbalski Klub Novi Pazar,0.058823529411764705
+FC Lienden,0.18518518518518517,Fudbalski Klub Partizan Beograd,0.0896358543417367
+FC Lisse,0.23333333333333334,Fudbalski Klub Radnički Niš,1.0
+FC Llapi,0.1111111111111111,Fudbalski Klub Spartak Ždrepčeva krv,0.2
+FC Locomotive Tbilisi,0.07142857142857142,Fudbalski Klub Vojvodina,0.12087912087912088
+FC Luftëtari (- 2020),0.0,Fudbalski klub Crvena zvezda Beograd,0.11517367458866545
+FC Lugano,0.058823529411764705,Fudbalski klub TSC Bačka Topola,0.19298245614035087
+FC Lusitanos,0.0,Fudbalski klub Čukarički Beograd,0.03571428571428571
+FC Luzern,0.14285714285714285,Fulham Football Club,0.08878366380585972
+FC Malisheva,0.0,Futbol Club Barcelona,0.09293394777265745
+FC Milsami Orhei,0.16129032258064516,Futbolniy Klub Dynamo Kyiv,0.09084167593622544
+FC Minaj,0.06734317343173432,Futebol Clube de Alverca,0.06451612903225806
+FC Mykolaiv,0.0,Futebol Clube de Arouca,0.08254356465912564
+FC Noah Yerevan,0.125,Futebol Clube de Famalicão,0.0783625730994152
+FC Nöttingen,0.2,Futebol Clube do Porto,0.07741016305208169
+FC Oberneuland,0.2916666666666667,Fußball-Club Augsburg 1907,0.08857583944423003
+FC Oleksandriya,0.07473650590865538,Fußball-Club St. Pauli von 1910,0.08462455303933254
+FC Orenburg,0.07756897241103558,Fußballclub Red Bull Salzburg,0.1069364161849711
+FC Pasching,0.0,Fußballklub Austria Wien,0.125
+FC Paços de Ferreira,0.07339699863574352,GAS Ialysos 1948,0.2727272727272727
+FC Penafiel,0.1341991341991342,GD Chaves,0.07667900581702802
+FC Petrocub Hincesti,0.06896551724137931,GFC Ajaccio,0.06199460916442048
+FC Prishtina,0.42857142857142855,GNK Dinamo Zagreb,0.11284722222222222
+FC Progrès Niederkorn,0.09523809523809523,GS Ergotelis,0.07724137931034483
+FC Pyunik Yerevan,0.13043478260869565,GVVV Veenendaal,0.2222222222222222
+FC RFS,0.10891089108910891,Gabon,0.08333333333333333
+FC Rijnvogels Katwijk,0.15384615384615385,Gainsborough Trinity,0.0
+FC Roskilde,0.15789473684210525,Gala Fairydean Rovers FC,0.0
+FC Rot-Weiß Koblenz,0.4444444444444444,Galatasaray Spor Kulübü,0.08574817827486866
+FC Rubin Kazan,0.06993166287015945,Gandzasar Kapan,0.0
+FC Rukh Lviv,0.0625,Gateshead FC,0.23076923076923078
+FC Samtredia,0.5,Gaziantep Futbol Kulübü A.Ş.,0.08389662027833002
+FC Santa Coloma,0.14583333333333334,Gaziantepspor (- 2020),0.07857142857142857
+FC Saxan Ceadir-Lunga,0.0,Gazprom Transgaz Stavropol (- 2014),0.0
+FC Schalke 04,0.08773252890899949,Gefle IF,0.5
+FC Schönberg 95,0.2727272727272727,Gelios Kharkiv,0.16666666666666666
+FC Shakhtar Donetsk,0.09363022449352072,Genoa Cricket and Football Club,0.07609323829705258
+FC Sheriff Tiraspol,0.10194174757281553,Gençlerbirliği Spor Kulübü,0.07617504051863858
+FC Shirak Gyumri,0.0,Getafe Club de Fútbol S. A. D. Team Dubai,0.0721724830988489
+FC Shkupi,0.0,Gil Vicente Futebol Clube,0.07686040195545898
+FC Sion,0.05555555555555555,Gillingham FC,0.2727272727272727
+FC Skanderborg,0.1111111111111111,Gimnàstic de Tarragona,0.16666666666666666
+FC Slovan Liberec,0.1118421052631579,Giresunspor,0.07503607503607504
+FC Sochaux-Montbéliard,0.08209959623149395,Girnyk Kryvyi Rig,0.2
+FC Spaeri Tbilisi,0.18181818181818182,Girnyk-Sport Gorishni Plavni,0.0
+FC St. Gallen 1879,0.061855670103092786,Girona Fútbol Club S. A. D.,0.08575634891424365
+FC Svendborg,0.17647058823529413,Glasgow University FC,1.0
+FC Sydvest 05,0.13793103448275862,Glenavon FC,0.5
+FC Sönderborg,0.2777777777777778,Glentoran FC,0.38461538461538464
+FC Südtirol,0.0,Gliwicki Klub Sportowy Piast Spółka Akcyjna,0.1875
+FC Ternopil ( -2018),0.10810810810810811,Go Ahead Eagles,0.08575899843505477
+FC Teutonia 05 Ottensen,0.38095238095238093,Goverla Uzhgorod (- 2016),0.08380414312617702
+FC Thun,0.08333333333333333,Granada CF,0.08960763520678686
+FC Tiraspol,0.0,Grasshopper Club Zürich,0.07692307692307693
+FC Tosno (-2018),0.07608695652173914,Greenock Morton FC,0.20202020202020202
+FC Trinity Zlin,0.1,Gretna FC 2008,0.25
+FC Tskhinvali,0.0,Grimsby Town,0.12121212121212122
+FC Tuapse ( -2022),1.0,Grupo Desportivo Estoril Praia,0.07743038593063019
+FC Tver,0.0,Grêmio Foot-Ball Porto Alegrense,0.09090909090909091
+FC Tyumen,0.07692307692307693,Guangzhou Evergrande Taobao,0.09090909090909091
+FC UNA Strassen,0.09090909090909091,Gzira United FC,0.0
+FC Udfordringen,0.5,Göztepe Sportif Yatırımlar A.Ş.,0.08343125734430082
+FC Ulisses Yerevan,0.0,HB Köge,0.23076923076923078
+FC Urartu Yerevan,0.10526315789473684,HB Tórshavn,0.0
+FC Uzhgorod,0.0,HBS Craeyenhout,0.09090909090909091
+FC Vaduz,0.08163265306122448,HHC Hardenberg,0.15789473684210525
+FC Vaslui,0.21052631578947367,HJK Helsinki,0.10273972602739725
+FC Verbroedering Denderhoutem Denderleeuw Eendracht Hekelgem,0.06832298136645963,HNK Hajduk Split,0.0880503144654088
+FC Veris Chisinau,0.0,HSK Zrinjski Mostar,0.10909090909090909
+FC Vestsjaelland,0.0639269406392694,HSV Hoek,0.11538461538461539
+FC Viktoria 1889 Berlin,0.21739130434782608,HVV Hollandia,0.125
+FC Viktoria Köln,0.21518987341772153,Hamburger Sport Verein,0.08750508750508751
+"FC Viktoria Plzeň, a.s.",0.058931860036832415,Hamilton Academical FC,0.08388429752066116
+FC Vizela,0.07410636442894507,Hammarby IF,0.0392156862745098
+FC Winterswijk,0.07692307692307693,Hamrun Spartans,0.09090909090909091
+FC Zestafoni,0.0,Hannover 96,0.10823101409731696
+FC Zimbru Chisinau,0.07317073170731707,Hapoel Beer Sheva,0.09285714285714286
+FC Zorya Lugansk,0.08223762849629453,Hapoel Haifa,0.0
+FC Zürich,0.1206896551724138,Hapoel Ramat Gan,0.0
+FC-Astoria Walldorf,0.12,Hapoel Tel Aviv,0.15
+FCI Levadia,0.0625,Harrogate Town,0.0
+FCI Tallinn,0.125,Hartlepool United,0.29411764705882354
+FH Hafnarfjördur,0.15384615384615385,Hatayspor,0.07980187121629059
+FIUK Odense,0.4444444444444444,Havant & Waterlooville FC,0.0
+FK Armavir,0.125,Heart of Midlothian Football Club,0.07877813504823152
+FK Astrakhan,0.2,Hellerup IK,1.0
+FK Atlantas Klaipeda (-2020),0.0,Helmond Sport,0.14285714285714285
+FK Auda,0.16666666666666666,Helsingborgs IF,0.14893617021276595
+FK Baltika,0.0683491062039958,Hemel Hempstead Town,0.0
+FK Banga Gargzdai,0.07692307692307693,Heracles Almelo,0.09534127843986999
+FK Bokelj,0.0,Hereford FC,0.0
+FK Borac Banja Luka,0.09375,Hertha BSC,0.08948787061994609
+FK Celik Niksic,0.3076923076923077,Hibernian Football Club,0.07851743477200683
+FK Chelyabinsk,0.15384615384615385,Hibernians FC,0.1111111111111111
+FK Chita,0.0,Hilleröd Fodbold,1.0
+FK Daugava Riga,0.125,Hobro IK,0.08742434431741762
+FK Decic Tuzi,0.21428571428571427,Holstebro Boldklub,0.0
+FK Dinamo Moskva,0.08371584699453552,Holstein Kiel,0.11441647597254005
+FK Dolgoprudnyi,0.25,Horsham FC,0.5
+FK Ekranas Panevezys (- 2014),0.1111111111111111,Hrvatski Nogometni Klub Rijeka,0.10491803278688525
+FK Haugesund,0.0,Huddersfield Town,0.08364083640836409
+FK Jablonec a.s.,0.11594202898550725,Hull City,0.08064516129032258
+FK Jagodina,0.07692307692307693,Hvidovre IF,0.0898876404494382
+FK Jelgava,0.2,Hércules CF,0.3
+FK Kalush,0.0,IFK Mariehamn,0.5
+FK Karpaty Lviv,0.07339449541284404,IFK Norrköping,0.0
+FK Kauno Zalgiris,0.2,IL Hødd,1.0
+FK Keshla,0.06451612903225806,Iberia 1999 Tbilisi,0.12195121951219512
+FK Kolos Kovalivka,0.0604308985811876,Idrottsföreningen  Brommapojkarna,0.3333333333333333
+FK Krasnodar,0.08447531443589262,Idrottsföreningen Elfsborg,0.125
+FK Kruoja Pakruojis (-2015),0.0,Idrottsföreningen Kamraterna Göteborg,0.10810810810810811
+FK Kryvbas Kryvyi Rig,0.07363861386138613,Ilioupoli,0.18181818181818182
+FK Kudrivka-1,0.0695364238410596,Ilves Tampere,0.2
+FK Kukësi,0.0625,Imolese Calcio 1919,0.25
+FK Liepaja,0.0,Ingulets Petrove,0.0739051094890511
+FK Mariupol,0.06908724155320221,Inter Club d'Escaldes,0.23529411764705882
+FK Minsk,0.13636363636363635,Inverness Caledonian Thistle FC,0.09486166007905138
+"FK Mladá Boleslav, a.s.",0.1206896551724138,Ionikos Nikeas,0.07363013698630137
+FK Mornar Bar,0.07692307692307693,Ipswich Town,0.07976653696498054
+FK Nizhny Novgorod,0.07506702412868632,Iraklis Psachnon,0.21212121212121213
+FK Obolon Kyiv,0.06673209028459273,Iraklis Thessaloniki,0.07197943444730077
+FK Panevezys,0.05263157894736842,Ironi Kiryat Shmona,0.125
+FK Partizani,0.041666666666666664,Irtysh Omsk,0.0
+FK Pirmasens,0.125,Irtysh Pavlodar (-2020),0.0
+FK Polissya Zhytomyr,0.06654991243432574,Istanbulspor,0.07692307692307693
+FK Poltava (-2018),0.10256410256410256,Ivory Coast,0.2
+FK Qabala,0.12745098039215685,JFK Ventspils,0.28125
+FK Radnik Bijeljina,0.0,JJK Jyväskylä,0.0
+FK Radnički 1923 Kragujevac,0.03571428571428571,JK Sillamäe Kalev,0.3333333333333333
+FK Riteriai,0.0,JK Trans Narva,0.5
+FK Rostov,0.07383367139959432,JVC Cuijk,0.3
+FK Sarajevo,0.175,Jagiellonia-Bialystok Sportowa Spólka Akcyjna,0.11864406779661017
+FK Saransk ( -2022),0.0,Jammerbugt FC,0.5
+FK Senica (- 2022),0.0,Jeunesse Esch,0.2222222222222222
+FK Sevastopol (- 2014),0.1,Juventud Torremolinos CF,0.0
+FK Sfîntul Gheorghe Suruceni (- 2023),0.0,Juventus Football Club,0.07831411077886943
+FK Sochi,0.08713886300093196,KA Akureyri,0.125
+FK Spartak Moskva,0.08916218293620293,KAS Eupen,0.08867775138558986
+FK Spartaks Jurmala,0.0,KF Egnatia,0.0
+FK Suduva Marijampole,0.07142857142857142,KF Feronikeli Drenas,1.0
+FK Sutjeska Niksic,0.125,KF Laçi,0.125
+FK TransINVEST,0.1111111111111111,KF Skënderbeu,0.13432835820895522
+FK Tuzla City,0.2727272727272727,KF Teuta,0.0
+FK Ufa,0.06748971193415639,KF Tirana,0.14285714285714285
+FK Velez Mostar,0.0,KKS Lech Poznań Spółka Akcyjna,0.05389221556886228
+FK Zalgiris Vilnius,0.07142857142857142,KR Reykjavík,0.17647058823529413
+FK Zeljeznicar Sarajevo,0.08695652173913043,KSC Lokeren (- 2020),0.08917789131444497
+FK Zeta Golubovac,0.45454545454545453,KV Kortrijk,0.07829977628635347
+FS Kozani,0.0,KV Oostende,0.0822538860103627
+FSC Mariupol,0.043478260869565216,Kairat Almaty,0.10067114093959731
+FSV Frankfurt,0.15,Kalju FC,0.1388888888888889
+FSV Union Fürstenwalde,0.18181818181818182,Kalmar Fotbollförening,0.3333333333333333
+FSV Zwickau,0.14285714285714285,KamAZ Naberezhnye Chelny,0.23529411764705882
+FT Braunschweig,0.18181818181818182,Kardemir Karabükspor,0.10165339865278629
+FV Engers 07,0.2727272727272727,Karlsruher SC,0.15625
+FV Illertissen,0.22727272727272727,Karpaty Lviv (-2021),0.07947019867549669
+FV Ravensburg,0.15384615384615385,Kashima Antlers FC,0.2
+Fakel Voronezh,0.0657672849915683,Kasımpaşa A.Ş.,0.08725931995083983
+Falkirk Football & Athletic Club,0.08157894736842106,Kayseri Erciyesspor,0.07938931297709924
+Fatih Karagümrük Sportif Faaliyetler San. Tic. A.Ş.,0.08734780307040763,Kayserispor Kulübü,0.08852813852813853
+Fenerbahçe Spor Kulübü,0.09165706763205529,Kelty Hearts FC,0.06666666666666667
+Feralpisalò,0.0,Khimik Dzerzhinsk,0.0
+Ferencvárosi TC,0.10429447852760736,Kidderminster Harriers,0.0
+Feyenoord Rotterdam,0.09567050429706503,Kilmarnock Football Club,0.08033648790746582
+Fjordager IF,0.4,King's Lynn Town,1.0
+Fleetwood Town,0.10526315789473684,Kisvárda FC,0.0
+Flevo Boys Emmeloord,0.5,Klub Sportowy Cracovia Spółka Akcyjna,0.0
+Floriana FC,0.1111111111111111,Klub Sportowy Górnik Zabrze Sportowa Spółka Akcyjna,0.3333333333333333
+Fluminense Football Club,0.08045977011494253,Klub Sportowy Lechia Gdańsk,0.23076923076923078
+Fodbold Club Fredericia,0.10810810810810811,Kocaelispor Kulübü,0.06571428571428571
+Fodbold Club Midtjylland,0.09760589318600368,Kolding IF,0.19444444444444445
+Fodbold Club Nordsjælland,0.09255631733594515,Koninklijke Atletiek Associatie Gent,0.08180883864337102
+Foggia Calcio,0.5,Koninklijke HFC Haarlem,0.14285714285714285
+Football Club Groningen,0.07596594629993451,Koninklijke Racing Club Genk,0.09322885272252361
+Football Club Internazionale Milano S.p.A.,0.08886107634543179,Koninklijke Sint-Truidense Voetbalvereniging,0.08223587942639743
+Football Club København,0.09251620506776664,Koninklijke Voetbal Club Westerlo,0.1005142589995325
+Football Club Lausanne-Sport,0.15555555555555556,Konyaspor,0.0768586387434555
+Football Club Lorient-Bretagne Sud,0.08961631338878455,Kozakken Boys,0.25
+Football Club Twente,0.08981424780567462,Kremin Kremenchuk,0.0
+Football Club Utrecht,0.09010458567980692,Kuban Holding Pavlovskaya,0.0
+Football Club Volendam,0.10148731408573929,Kuban Krasnodar,0.16666666666666666
+Football Club de Metz,0.08280922431865828,Kuban Krasnodar (-2018),0.07068452380952381
+Football Club de Nantes,0.07186383694053372,Kuopion Palloseura,0.17333333333333334
+Forest Green Rovers ,0.3333333333333333,KÍ Klaksvík,0.08
+Forfar Athletic FC,0.20930232558139536,L'Aquila 1927,0.18181818181818182
+Formartine United FC,0.2222222222222222,LNZ Cherkasy,0.05711318795430945
+Forres Mechanics FC,1.0,La Fiorita 1967,0.23529411764705882
+Fort William FC,1.0,Lada Togliatti,0.0
+Forte Taganrog,0.0,Larne FC,0.15151515151515152
+Fortuna Düsseldorf,0.09099437148217636,Le Havre Athletic Club,0.07629427792915532
+Fortuna Sittardia Combinatie,0.08642883413019492,Leeds United Association Football Club,0.09504837791690382
+Fotbal Club CFR 1907 Cluj SA,0.07981220657276995,Legia Warszawa Spółka Akcyjna,0.12640449438202248
+Fotbal Club Petrolul Ploiești,0.15384615384615385,Legion-Dinamo Makhachkala,0.0
+Fotbal Club Rapid 1923 SA,0.0,Leicester City,0.09607293127629733
+Fotballklubben Bodø/Glimt,0.10277777777777777,Leixões SC,0.09090909090909091
+Fram Reykjavík,0.0,Levante Unión Deportiva S.A.D.,0.08491228070175438
+Fraserburgh FC,0.14285714285714285,Levski Sofia,0.07142857142857142
+Fredensborg BI,0.0,Leyton Orient,0.0
+Fredericia fF,1.0,Liepajas Metalurgs,0.5
+Frederikssund IK,0.0,Lierse SK (- 2018),0.10034602076124567
+Fredrikstad Fotballklubb,0.04878048780487805,Lille Olympique Sporting Club,0.07265774378585087
+Frosinone Calcio,0.08060453400503778,Lillestrøm Sportsklubb,0.15384615384615385
+Fudbalski Klub Novi Pazar,0.09090909090909091,Lincoln City,0.11538461538461539
+Fudbalski Klub Partizan Beograd,0.08579881656804733,Lincoln Red Imps FC,0.171875
+Fudbalski Klub Radnički Niš,0.0,Linfield FC,0.12195121951219512
+Fudbalski Klub Spartak Ždrepčeva krv,0.16666666666666666,Linlithgow Rose FC,0.058823529411764705
+Fudbalski Klub Vojvodina,0.12195121951219512,Linzer Athletik-Sport-Klub,0.09032258064516129
+Fudbalski klub Crvena zvezda Beograd,0.08088235294117647,Litex Lovech,0.3333333333333333
+Fudbalski klub TSC Bačka Topola,0.10909090909090909,Liverpool Football Club,0.09709013484740951
+Fudbalski klub Čukarički Beograd,0.14705882352941177,Livingston Football Club,0.07522859517871987
+Fulham Football Club,0.08043665613329504,Livyi Bereg Kyiv,0.05167173252279635
+Futbol Club Barcelona,0.10284378652123101,Llandudno FC,0.0
+Futbolniy Klub Dynamo Kyiv,0.08506543494996151,Llanelli AFC,0.0
+Futebol Clube de Alverca,0.07479224376731301,Lochee United FC,0.0
+Futebol Clube de Arouca,0.07620762076207621,Lokomotiv 2 Moskow,0.0
+Futebol Clube de Famalicão,0.0722753346080306,Lokomotiv Plovdiv,0.15625
+Futebol Clube do Porto,0.08615819209039548,Lokomotyv Kyiv,0.16666666666666666
+Fußball-Club Augsburg 1907,0.09030837004405286,Los Angeles Football Club,0.09090909090909091
+Fußball-Club St. Pauli von 1910,0.08015267175572519,Lossiemouth FC,0.0
+Fußballclub Red Bull Salzburg,0.07890743550834597,Luch Vladivostok,0.18181818181818182
+Fußballklub Austria Wien,0.12307692307692308,Ludogorets Razgrad,0.11165048543689321
+GAS Ialysos 1948,0.3,Luton Town,0.1053639846743295
+GD Chaves,0.08721560130010834,Lyngby Boldklub,0.08785529715762273
+GFC Ajaccio,0.08310991957104558,MFK Mykolaiv,0.2727272727272727
+GNK Dinamo Zagreb,0.10374149659863946,MFK Ruzomberok,0.029411764705882353
+GS Ergotelis,0.10695876288659793,MKE Ankaragücü,0.07799892415277031
+GVVV Veenendaal,0.21739130434782608,MSK Zilina,0.13043478260869565
+Gabon,0.2777777777777778,MSV Duisburg,0.0
+Galatasaray Spor Kulübü,0.08813672922252011,MTK Budapest,0.5
+Gandzasar Kapan,0.5,MVV Maastricht,0.19047619047619047
+Gateshead FC,0.0,Maccabi Haifa,0.15757575757575756
+Gaziantep Futbol Kulübü A.Ş.,0.08091540662035145,Maccabi Netanya,0.05555555555555555
+Gaziantepspor (- 2020),0.08189655172413793,Maccabi Petah Tikva,0.0
+Gefle IF,0.5,Maccabi Tel Aviv,0.09749303621169916
+Gelios Kharkiv,0.06666666666666667,Macclesfield Town FC,0.5
+Genoa Cricket and Football Club,0.08333333333333333,Maidenhead United,0.0
+Gentofte VI,0.23076923076923078,Maidstone United,0.25
+Gençlerbirliği Spor Kulübü,0.08576998050682261,Maldon & Tiptree FC,0.0
+Germania Halberstadt,0.2,Mali,0.0
+Gernika Club,0.3,Malmö Fotbollförening,0.12154696132596685
+Getafe Club de Fútbol S. A. D. Team Dubai,0.06239396795475966,Mamelodi Sundowns FC,0.0
+Gil Vicente Futebol Clube,0.07117041979427301,Manchester City Football Club,0.09252235166621511
+Gillingham FC,0.08771929824561403,Manchester United Football Club,0.08777605851737234
+Gimnàstic de Tarragona,0.05714285714285714,Mansfield Town,0.0967741935483871
+Gimnástica Segoviana CF,0.1,Mantova 1911,0.14285714285714285
+Gimnástica de Torrelavega,0.0,Marko FC,0.14285714285714285
+Giresunspor,0.07857142857142857,Marsaxlokk FC,0.0
+Girnyk Kryvyi Rig,0.125,Mashuk-KMV Pyatigorsk,0.0
+Girnyk-Sport Gorishni Plavni,0.2,Mersin Talimyurdu SK,0.099601593625498
+Girona Fútbol Club S. A. D.,0.08171797795515014,Metalist Kharkiv,0.06369426751592357
+Glasgow University FC,0.0,Metalist Kharkiv (- 2016),0.09097801364670205
+Glenavon FC,0.0,Metalurg Donetsk (- 2015),0.0881057268722467
+Glentoran FC,0.0,Metalurg Skopje,0.5
+Gliwicki Klub Sportowy Piast Spółka Akcyjna,0.0,Metalurg Zaporizhya (-2016),0.08185404339250493
+Glostrup FK,1.0,Middelfart Boldklub,0.0
+Go Ahead Eagles,0.08971840209561231,Middlesbrough FC,0.08405172413793104
+Gosport Borough,0.0,Millwall FC,0.16981132075471697
+Goverla Uzhgorod (- 2016),0.08779631255487269,Milton Keynes Dons,0.125
+Granada CF,0.07690246516613077,Mladost Podgorica,0.09090909090909091
+Grasshopper Club Zürich,0.09433962264150944,Modena FC,0.07462686567164178
+Greenock Morton FC,0.08823529411764706,Molde Fotballklubb,0.1037037037037037
+Greifswalder FC,0.14285714285714285,Montpellier HSC,0.08375686115064038
+Greve Fodbold,0.2857142857142857,Montrose FC,0.14285714285714285
+Grimsby Town,0.15789473684210525,Mordovia Saransk (-2020),0.07991360691144708
+Grupo Desportivo Estoril Praia,0.08036825080865886,Morecambe FC,0.23255813953488372
+Guangzhou Evergrande Taobao,0.375,Moreirense Futebol Clube,0.06746126340882003
+Guiseley AFC,0.0,Morocco,0.036585365853658534
+Gzira United FC,0.2,Morski Klub Sportowy Pogoń Szczecin,0.13636363636363635
+Görslev IF,1.0,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,0.09090909090909091
+Göztepe Sportif Yatırımlar A.Ş.,0.08721864951768489,Motherwell Football Club,0.08624801271860096
+HB Köge,0.17757009345794392,Mozambique,0.1724137931034483
+HB Tórshavn,0.0,Musselburgh Athletic FC,0.0
+HBS Craeyenhout,0.2222222222222222,Málaga CF,0.07434640522875817
+HHC Hardenberg,0.0625,ND Gorica,0.3
+HJK Helsinki,0.06766917293233082,NK Bravo,0.0
+HNK Hajduk Split,0.09448818897637795,NK Celje,0.0
+HSC '21 Haaksbergen,1.0,NK Domzale,0.17391304347826086
+HSK Zrinjski Mostar,0.07692307692307693,NK Lokomotiva Zagreb,0.12903225806451613
+HSV Hoek,0.2,NK Maribor,0.1099476439790576
+HV & CV Quick,0.09090909090909091,NK Olimpija Ljubljana,0.14634146341463414
+HVV Hollandia,0.0,NK Osijek s.d.d.,0.14285714285714285
+Haarby/Flemlöse,0.4,NK Siroki Brijeg,0.17391304347826086
+Hallescher FC,0.20408163265306123,NK Slaven Belupo Koprivnica,0.1111111111111111
+Hamburger Sport Verein,0.07547923322683706,NK Varazdin,0.06666666666666667
+Hamilton Academical FC,0.09109645507007419,NK Veres Rivne,0.06674405107370865
+Hammarby IF,0.05333333333333334,NS Mura,0.16
+Hampton & Richmond Borough,0.0,NSÍ Runavík,0.24
+Hamrun Spartans,0.11627906976744186,Naftan Novopolotsk,0.0
+Hannover 96,0.08611111111111111,Nairn County FC,0.0
+Hapoel Beer Sheva,0.050724637681159424,Nart Cherkessk,0.0
+Hapoel Haifa,0.16666666666666666,Naval 1º de Maio,0.19047619047619047
+Hapoel Ramat Gan,0.1,Needham Market FC,0.0
+Hapoel Tel Aviv,0.14814814814814814,Neftchi Baku,0.03125
+Harkemase Boys,0.23809523809523808,Neftekhimik Nizhnekamsk,0.0
+Haro Deportivo,0.0,Neman Grodno,0.10714285714285714
+Harrogate Town,0.0,Newcastle United Football Club,0.08333333333333333
+Hartlepool United,0.16666666666666666,Newport County,0.047619047619047616
+Hatayspor,0.08475540386803185,Newtown AFC,0.2857142857142857
+Havant & Waterlooville FC,0.5,Nigeria,0.09090909090909091
+Haverfordwest County,1.0,Nijmegen Eendracht Combinatie,0.09141846063108228
+Heart of Midlothian Football Club,0.0851063829787234,Niki Volou,0.15
+Hedensted IF,0.2857142857142857,Nooit Opgeven Altijd Doorzetten Aangenaam Door Vermaak En Nuttig Door Ontspanning Combinatie Breda,0.08974358974358974
+Hellerup IK,0.12307692307692308,Northampton Town,0.375
+Helmond Sport,0.17391304347826086,Norwich City,0.08870967741935484
+Helsingborgs IF,0.0975609756097561,Nosta Novotroitsk,0.3333333333333333
+Heracles Almelo,0.09834324553950723,Nottingham Forest Football Club,0.09100310237849017
+Hereford FC,0.0,Notts County,0.23809523809523808
+Hereford United (- 2014),0.0,Novara Calcio 1908,0.1794871794871795
+Herlev IF,0.0,Nyköbing FC,0.0
+Hertha BSC,0.08929577464788732,Nyva Ternopil,0.0
+Hibernian Football Club,0.0788891619562546,Nîmes Olympique,0.08952380952380952
+Hibernians FC,0.3333333333333333,ODIN '59 Heemskerk,0.2
+Hilleröd Fodbold,0.14084507042253522,OF Ierapetras,0.1111111111111111
+Hobro IK,0.07847082494969819,OFK Olimpik Novi Grad - Sarajevo ,0.0
+Holbaek B&I,0.20634920634920634,Odds BK,0.2
+Holstebro Boldklub,0.1875,Odense Boldklub,0.09095515581454269
+Holstein Kiel,0.12093023255813953,Odysseas Kordeliou,0.0
+Hrvatski Nogometni Klub Rijeka,0.07420494699646643,Oldham Athletic,0.21568627450980393
+Huddersfield Town,0.06289308176100629,Olimpik Donetsk,0.0789873417721519
+Hull City,0.08420208500400962,Olympiakos Syndesmos Filathlon Peiraios,0.07434284792775359
+Humlebaek BK,1.0,Olympiakos Volou,0.14285714285714285
+Hundested IK,0.1,Olympique Gymnaste Club Nice Côte d'Azur,0.07016574585635359
+Huntly FC,0.0,Olympique Lyonnais,0.08699134892662608
+Husum Boldklub,0.16666666666666666,Olympique de Marseille,0.08065051443743777
+Hvidovre IF,0.1092436974789916,Olímpic Xàtiva,0.15384615384615385
+Hércules CF,0.1,Omilos Filathlon Irakliou FC,0.07722439843312814
+Hörsholm Usseröd IK,0.2,Omonia Nicosia,0.07006369426751592
+IF Lyseng,0.19047619047619047,Ordabasy Shymkent,0.23076923076923078
+IF Skjold Birkeröd,0.2,Orduspor,0.054140127388535034
+IFK Mariehamn,0.5,Oud-Heverlee Leuven,0.09203102961918194
+IFK Norrköping,0.2,Oxford City,0.5
+IL Hødd,0.0,Oxford United,0.11904761904761904
+IRON Zaporizhya,0.42857142857142855,PAS Giannina,0.07602012297372834
+Iberia 1999 Tbilisi,0.13157894736842105,PAS Lamia 1964,0.06697459584295612
+Idrottsföreningen  Brommapojkarna,0.125,PASA Irodotos,0.125
+Idrottsföreningen Elfsborg,0.07446808510638298,PFC Prykarpattya Ivano-Frankivsk,0.0
+Idrottsföreningen Kamraterna Göteborg,0.021739130434782608,PFK CSKA Moskva,0.07675753228120516
+Ilioupoli,0.0,PFK Krylya Sovetov Samara,0.08201811125485123
+Ilves Tampere,0.09090909090909091,PFK Lviv,0.06661115736885928
+Ingulets Petrove,0.05916030534351145,PFK Stal Kamyanske (-2018),0.06559263521288838
+Inter Club d'Escaldes,0.07317073170731707,PFK Tambov (-2021),0.08815028901734104
+Internacional de Madrid,0.0,PGS Kissamikos,0.18421052631578946
+Inverness Caledonian Thistle FC,0.0965965965965966,PS Kalamata,0.0967741935483871
+Ionikos Nikeas,0.0642361111111111,Pafos FC,0.05825242718446602
+Ipswich Town,0.08786610878661087,Paide Linnameeskond,0.19444444444444445
+Iraklis Psachnon,0.0967741935483871,Paksi FC,0.11904761904761904
+Iraklis Thessaloniki,0.0667574931880109,Palermo FC,0.09015345268542199
+Ironi Kiryat Shmona,0.20588235294117646,Panachaiki GE,0.17142857142857143
+Irtysh Omsk,0.0,Panargiakos,0.0
+Irtysh Pavlodar (-2020),0.0,Panathinaikos Athlitikos Omilos,0.06955885044847153
+Ishöj IF,0.20512820512820512,Pandurii Targu Jiu (- 2022),0.11363636363636363
+Istanbulspor,0.08603491271820449,Panegialios GS,0.09090909090909091
+Ivory Coast,0.07692307692307693,Panelefsiniakos AO,0.23809523809523808
+JFK Ventspils,0.125,Panetolikos Agrinio,0.07098618389709385
+JJK Jyväskylä,0.0,Panionios Athens,0.07960014809329878
+JK Sillamäe Kalev,0.36363636363636365,Panserraikos Serres,0.08523290386521308
+JK Trans Narva,1.0,Panthessalonikios Athlitikos Omilos Konstantinoupoliton,0.08319039451114923
+JOS Watergraafsmeer,0.4,Panthrakikos Komotini,0.0759027266028003
+JVC Cuijk,0.0,Paris Football Club,0.08
+Jagiellonia-Bialystok Sportowa Spólka Akcyjna,0.075,Paris Saint-Germain Football Club,0.08430054978619425
+Jammerbugt FC,0.1836734693877551,Parma Calcio 1913,0.0918918918918919
+Jeunesse Esch,0.0,Partick Thistle FC,0.07927461139896373
+Jove Español San Vicente,0.25,Pelister Bitola,0.5
+Juventud Torremolinos CF,0.14285714285714285,Pendikspor,0.10123456790123457
+Juventus Football Club,0.08020410833442365,Penicuik Athletic FC,0.0
+KA Akureyri,0.15,Penybont FC,1.0
+KAS Eupen,0.08914100486223663,Peterborough United,0.14285714285714285
+KF Egnatia,0.13333333333333333,Peterhead FC,0.4
+KF Feronikeli Drenas,0.0,Piacenza Calcio 1919,0.14285714285714285
+KF Laçi,0.10526315789473684,Pierikos Katerini,0.1111111111111111
+KF Skënderbeu,0.0967741935483871,Pisa Sporting Club,0.09284332688588008
+KF Teuta,0.2,Plymouth Argyle,0.08333333333333333
+KF Tirana,0.06666666666666667,Podillya Khmelnytskyi,0.0
+KF Vllaznia,0.0,Pollok FC,0.0
+KFC Uerdingen 05,0.1,Pordenone Calcio,0.07142857142857142
+KKS Lech Poznań Spółka Akcyjna,0.11564625850340136,Port Vale FC,0.20588235294117646
+KR Reykjavík,0.1111111111111111,Portimonense SC,0.08203732503888025
+KSC Lokeren (- 2020),0.07786483839373164,Portsmouth FC,0.058823529411764705
+KSV Hessen Kassel,0.1111111111111111,Preston Athletic FC,0.0
+KV Kortrijk,0.09025180752929444,Preston North End,0.1935483870967742
+KV Oostende,0.10032679738562092,Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle,0.09860664523043944
+Kairat Almaty,0.07936507936507936,Pro Piacenza 1919,0.0
+Kairat Moscow ( -2022),0.1111111111111111,Promotora del Club Pachuca S. A. de C. V.,0.0
+Kalju FC,0.16129032258064516,Proodeftiki Neolea,0.2
+Kalmar Fotbollförening,0.0,Puskás Akadémia FC,0.17142857142857143
+KamAZ Naberezhnye Chelny,0.025,Qarabağ FK,0.11032863849765258
+Kampaniakos,0.18181818181818182,Queen of the South FC,0.10606060606060606
+Karbon Cherkasy,0.0,Queen's Park FC,0.16129032258064516
+Kardemir Karabükspor,0.0718132854578097,Queens Park Rangers,0.10861423220973783
+Karlslunde IF,0.0,Quick Boys,0.23809523809523808
+Karlsruher SC,0.15584415584415584,Qyzyljar Petropavlovsk,0.0
+Karpaty Lviv (-2021),0.08951048951048951,RAAL La Louvière,0.07096774193548387
+Kashima Antlers FC,0.09090909090909091,RAEC Mons (- 2015),0.07560137457044673
+Kastrup BK,0.5,RFC Seraing,0.09867452135493372
+Kasımpaşa A.Ş.,0.0993485342019544,RFK Akhmat Grozny,0.07979886313948405
+Kaysar Kyzylorda,0.0,RKC Waalwijk,0.09778403095321843
+Kayseri Erciyesspor,0.09618320610687023,RKS Raków Częstochowa SA,0.08823529411764706
+Kayserispor Kulübü,0.07424242424242425,RKSV Groene Ster,0.2727272727272727
+Keith FC,0.0,RNK Split,0.041666666666666664
+Kelty Hearts FC,0.0,RWD Molenbeek,0.10625
+Khimik Dzerzhinsk,0.02564102564102564,RZ Pellets Wolfsberger Athletiksport Club,0.07272727272727272
+Kickers Offenbach,0.09523809523809523,Rabotnicki Skopje,0.07142857142857142
+Kidderminster Harriers,0.14285714285714285,Racing Club de Lens,0.08558072635742539
+Kilmarnock Football Club,0.08614470613197539,Racing Club de Strasbourg Alsace,0.08370568960381293
+King's Lynn Town,0.0,Racing FC Union Luxembourg,0.0
+Kjellerup IF,0.288135593220339,Racing Ferrol,0.0
+Klub Sportowy Cracovia Spółka Akcyjna,1.0,Racing Santander,0.1111111111111111
+Klub Sportowy Górnik Zabrze Sportowa Spółka Akcyjna,0.0,Raith Rovers FC,0.12307692307692308
+Klub Sportowy Lechia Gdańsk,0.07692307692307693,Raja Club Athletic,0.2222222222222222
+Kocaelispor Kulübü,0.05,Randers Fodbold Club,0.08948383984563435
+Kolding Boldklub,0.36,Rangers Football Club,0.09264126149802891
+Kolding IF,0.16822429906542055,RasenBallsport Leipzig,0.09699424429759113
+Kolos Polonne,0.3333333333333333,Ravenna FC,0.0
+Koninklijke Atletiek Associatie Gent,0.08906217935563308,Rayo Vallecano de Madrid S. A. D.,0.08263500931098697
+Koninklijke HFC Haarlem,0.3125,Reading FC,0.09213483146067415
+Koninklijke Racing Club Genk,0.09240990537547815,Real Balompédica Linense,0.5
+Koninklijke Sint-Truidense Voetbalvereniging,0.07728894173602854,Real Betis Balompié S.A.D.,0.0856005308560053
+Koninklijke Voetbal Club Westerlo,0.08989287377736377,Real Club Celta de Vigo S. A. D.,0.08447561364360855
+Konyaspor,0.07120743034055728,Real Club Deportivo Mallorca S.A.D.,0.07574304889741132
+Kopenhagen KFUM,0.0,Real Jaén CF,0.058823529411764705
+Kormil Yavoriv,0.3333333333333333,Real Madrid Club de Fútbol,0.09405040270200052
+Kosmos Dolgoprudnyi,0.0,Real Murcia CF,0.2
+Kozakken Boys,0.1694915254237288,Real Oviedo S.A.D.,0.08215962441314555
+Kremin Kremenchuk,0.12,Real SC,0.0
+Krymteplytsya Molodizhne (- 2014),0.2222222222222222,Real Sociedad de Fútbol S.A.D.,0.0796728264162375
+Krystal Kherson,0.2777777777777778,Real Valladolid CF,0.08268646641916975
+Kuban Holding Pavlovskaya,0.0,Real Zaragoza,0.0835214446952596
+Kuban Krasnodar,0.0,Real Ávila CF,1.0
+Kuban Krasnodar (-2018),0.08045977011494253,Recreativo Huelva,0.2727272727272727
+Kuopion Palloseura,0.0684931506849315,Reggina Calcio,0.08823529411764706
+KÍ Klaksvík,0.11538461538461539,Reial Club Deportiu Espanyol de Barcelona S.A.D.,0.07993791230112533
+L'Aquila 1927,0.0,Rende Calcio 1968,0.0
+LNZ Cherkasy,0.0642570281124498,Riga FC,0.16279069767441862
+La Fiorita 1967,0.2222222222222222,Rio Ave Futebol Clube,0.07314099959366112
+Larne FC,0.034482758620689655,Rochdale AFC,0.19230769230769232
+Las Rozas CF,0.06666666666666667,Roda JC Kerkrade,0.10436755530346001
+Le Havre Athletic Club,0.07942238267148015,Rodina Moscow,0.25
+Ledöje-Smörum Fodbold,0.13513513513513514,Rosenborg Ballklub,0.10247349823321555
+Leeds United Association Football Club,0.10051216389244558,Ross County FC,0.08173302107728338
+Legia Warszawa Spółka Akcyjna,0.08991825613079019,Rotherham United,0.16326530612244897
+Legion-Dinamo Makhachkala,0.09090909090909091,Rotor Volgograd,0.08181818181818182
+Leher TS Bremerhaven,0.3333333333333333,Rovaniemen Palloseura,0.22727272727272727
+Leicester City,0.08551401869158878,Royal Antwerp Football Club,0.07684856312560542
+Leixões SC,0.10091743119266056,Royal Charleroi Sporting Club,0.08095018450184502
+Levante Unión Deportiva S.A.D.,0.07795957651588066,Royal Excel Mouscron (-2022),0.08901790033865506
+Levski Sofia,0.06666666666666667,Royal Sporting Club Anderlecht,0.0878391959798995
+Leyton Orient,0.0625,Royal Standard Club de Liège,0.0830550918196995
+Liepajas Metalurgs,1.0,Royale Union Saint-Gilloise,0.08249400479616308
+Lierse SK (- 2018),0.06775700934579439,Ruch Chorzow,0.13636363636363635
+Lille Olympique Sporting Club,0.0742531514418926,Rudar Pljevlja,1.0
+Lillestrøm Sportsklubb,0.15384615384615385,S. A. F. Botafogo,0.03076923076923077
+Linares Deportivo,0.09523809523809523,SC Bastia,0.08438356164383562
+Lincoln City,0.14814814814814814,SC Beira-Mar,0.10187667560321716
+Lincoln Red Imps FC,0.13636363636363635,SC Cambuur Leeuwarden,0.0975609756097561
+Linfield FC,0.10256410256410256,SC Covilhã,0.10377358490566038
+Linlithgow Rose FC,0.5,SC Dinamo 1948 SA,0.1111111111111111
+Linzer Athletik-Sport-Klub,0.1276595744680851,SC Dnipro-1,0.07766272189349112
+Listrup UIF,0.0,SC Farense,0.0748936170212766
+Litex Lovech,0.0,SC Fotbal Club FCSB SA,0.10736842105263159
+Liverpool Football Club,0.0940515627250468,SC Freamunde,0.0
+Livingston Football Club,0.07444492816717457,SC Genemuiden,0.23529411764705882
+Livyi Bereg Kyiv,0.06060606060606061,SC Metalurg Zaporizhya,0.0
+Lokomotiv 2 Moskow,0.1,SC Olhanense,0.08045977011494253
+Lokomotiv Liski,0.09090909090909091,SC Paderborn 07,0.0832282471626734
+Lokomotiv Plovdiv,0.1388888888888889,SC União Torreense,0.09090909090909091
+Lokomotyv Kyiv,0.08695652173913043,SC Veendam,0.3333333333333333
+Lorca FC,0.0,SD Eibar,0.07719672714336535
+Los Angeles Football Club,0.0,SD Formentera,0.10714285714285714
+Lossiemouth FC,0.0,SD Huesca,0.08392434988179669
+Lothian Thistle Hutchison Vale FC,0.3333333333333333,SD Ponferradina,0.1111111111111111
+Luch Vladivostok,0.14285714285714285,SG Dynamo Dresden,0.18421052631578946
+Ludogorets Razgrad,0.11325301204819277,SJK Seinäjoki,0.2222222222222222
+Luki-Energia Velikie Luki,0.26666666666666666,SK Beveren,0.0927719821162444
+Luncarty FC,0.0,SK Poltava,0.08881578947368421
+Luton Town,0.09010989010989011,"SK Sigma Olomouc, a.s.",0.11538461538461539
+Lyngby Boldklub,0.075,"SK Slavia Praha, a.s.",0.08668076109936575
+Lystrup IF,0.19047619047619047,SK Tavriya Simferopol ( - 2022),0.06765676567656766
+Länk FC Vilaverdense ,0.18181818181818182,SKA Khabarovsk,0.07887323943661972
+Lüneburger SK Hansa,0.125,SKA Rostov-na-Donu,0.0
+MFK Mykolaiv,0.1095890410958904,SKN St. Pölten,0.125
+MFK Ruzomberok,0.125,SM Caen,0.07612833061446438
+MIKA Ashtarak,0.0,SP Tre Penne,1.0
+MKE Ankaragücü,0.07837980010520779,SPAL,0.08434712084347121
+MSK Zilina,0.15714285714285714,SS Arezzo,0.0
+MSV Duisburg,0.1590909090909091,SS Juve Stabia ,0.12
+MTK Budapest,0.0,SS Matelica Calcio,0.0
+MTV Eintracht Celle,0.38461538461538464,SS Monopoli 1966,0.0
+MVV Alcides,0.3333333333333333,SSD Città di Teramo,0.0
+MVV Maastricht,0.1111111111111111,SSD San Nicolò Notaresco,0.0
+Maccabi Haifa,0.10666666666666667,SV 07 Elversberg,0.15789473684210525
+Maccabi Netanya,0.1,SV Darmstadt 98,0.08844133099824869
+Maccabi Petah Tikva,0.25,SV Sandhausen,0.1836734693877551
+Maccabi Tel Aviv,0.1246376811594203,SV Spakenburg,0.15384615384615385
+Macclesfield FC,0.045454545454545456,SVV Scheveningen,0.25
+Macclesfield Town FC,0.09090909090909091,Sabah FK,0.041666666666666664
+Maidenhead United,0.0,Saint Mirren Football Club,0.0887056471764118
+Maidstone United,0.0,Salford City,0.23333333333333334
+Makedonija Gjorce Petrov,1.0,Samsunspor,0.07765314926660914
+Makedonikos Neapolis,0.15384615384615385,Sarpsborg 08 Fotballforening,0.16279069767441862
+Maldon & Tiptree FC,0.0,Sauchie Juniors FC,1.0
+Mali,0.11428571428571428,Savona FBC,0.0
+Malmö Fotbollförening,0.09108159392789374,Scarborough Athletic,0.0
+Mamelodi Sundowns FC,0.07142857142857142,Scunthorpe United,0.0
+Manchester City Football Club,0.10529232474369632,Seattle Sounders FC,0.05
+Manchester United Football Club,0.0840912270882888,Senegal,0.07692307692307693
+Manises CF,0.0,Sepsi OSK Sf. Gheorghe,0.0
+Mansfield Town,0.125,Servette Football Club 1890 SA,0.09375
+Marbella FC,0.09090909090909091,Sevilla Fútbol Club S.A.D.,0.08377180836333425
+Marine FC,0.25,Shakhter Karaganda,0.08823529411764706
+Marko FC,0.13043478260869565,Shakhter Soligorsk,0.11864406779661017
+Marsaxlokk FC,1.0,Shamrock Rovers,0.16666666666666666
+Marstal/Rise IF,0.3125,Sheffield United,0.0704879938032533
+Mashuk-KMV Pyatigorsk,0.23076923076923078,Sheffield Wednesday,0.1111111111111111
+Mejrup GU,0.0,Shelbourne FC,0.05263157894736842
+Melilla CD,0.3,Shinnik Yaroslavl,0.14705882352941177
+Mersin Talimyurdu SK,0.08350100603621731,Shkendija Tetovo,0.09523809523809523
+Merstham FC,0.5,Shrewsbury Town,0.1527777777777778
+Metalist Kharkiv,0.08734939759036145,Sibir Novosibirsk (- 2019),0.0
+Metalist Kharkiv (- 2016),0.08576051779935275,Sicula Leonzio,0.0
+Metallurg Asha,0.0,Siena FC,0.10869565217391304
+Metallurg Lipetsk,0.26666666666666666,Sileks Kratovo,0.0
+Metalurg Donetsk (- 2015),0.1012514220705347,Silkeborg Idrætsforening,0.09504262709188506
+Metalurg Skopje,0.6666666666666666,Sirens FC,0.0
+Metalurg Zaporizhya (-2016),0.08029197080291971,Sivasspor,0.08960328317373462
+Middelfart Boldklub,0.14864864864864866,Skala Stryi,1.0
+Middlesbrough FC,0.07971014492753623,Skive IK,0.0
+Millwall FC,0.10909090909090909,Skonto Riga (- 2016),0.16666666666666666
+Milton Keynes Dons,0.22727272727272727,Slask Wroclaw,0.14754098360655737
+Mladost Podgorica,0.23529411764705882,Slavia Sofia,0.5
+Modena FC,0.1111111111111111,Sligo Rovers,0.06666666666666667
+Molde Fotballklubb,0.072992700729927,Slovan Bratislava,0.12162162162162163
+Montpellier HSC,0.08375998361662912,Sociedade Esportiva Palmeiras,0.15384615384615385
+Montrose FC,0.1111111111111111,Società Sportiva Calcio Napoli,0.0844965844965845
+Mordovia Saransk (-2020),0.0801317233809001,Società Sportiva Lazio S.p.A.,0.08257686676427525
+Moreirense Futebol Clube,0.07367015357222347,Sokol Saratov,0.11764705882352941
+Morocco,0.045454545454545456,Solihull Moors,0.3333333333333333
+Morski Klub Sportowy Pogoń Szczecin,0.08,South Africa,0.2
+Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,0.1,Southampton FC,0.08551411498042448
+Morud IF,0.2727272727272727,Southend United,0.3333333333333333
+Motherwell Football Club,0.08450425489808035,Southport FC,0.0
+Mozambique,0.09090909090909091,SpVgg Greuther Fürth,0.08152173913043478
+Myllykosken Pallo -47,0.0,Sparta Rotterdam,0.08121668234556287
+Myr Gornostaivka,0.0,Spartak Kostroma,0.0
+Málaga CF,0.08256513026052104,Spartak Nalchik,0.15384615384615385
+Mérida AD,0.16666666666666666,Spartak Trnava,0.08536585365853659
+ND Gorica,0.23076923076923078,Spartak Vladikavkaz (-2020),0.0726643598615917
+NK Bravo,0.0,Spezia Calcio,0.09231805929919137
+NK Celje,0.12244897959183673,Sport Lisboa e Benfica,0.08144391408114558
+NK Domzale,0.0625,Sport-Club Freiburg,0.0893189430591738
+NK Lokomotiva Zagreb,0.05405405405405406,Sportclub Heerenveen,0.09738717339667459
+NK Maribor,0.12121212121212122,Sportclub Rheindorf Altach,0.03225806451612903
+NK Olimpija Ljubljana,0.11594202898550725,Sportclub Telstar,0.09533468559837728
+NK Osijek s.d.d.,0.0784313725490196,Sporting Clube de Braga,0.08687943262411348
+NK Siroki Brijeg,0.13636363636363635,Sporting Clube de Portugal,0.08900190718372536
+NK Slaven Belupo Koprivnica,0.0,Sporting Gijón,0.08313253012048193
+NK Varazdin,0.05,Sportklub Puntigamer Sturm Graz,0.11515151515151516
+NK Veres Rivne,0.07997698504027619,Sportklub Rapid,0.12074303405572756
+NS Mura,0.11363636363636363,Sportsklubben Brann,0.06796116504854369
+NSÍ Runavík,0.2,Sportverein Werder Bremen von 1899,0.10170536264639408
+Naesby Boldklub,0.22727272727272727,Sportvereniging Zulte Waregem,0.09523809523809523
+Naestved Boldklub,0.10843373493975904,St Albans City,0.0
+Naftan Novopolotsk,0.0,St Joseph's FC,0.2
+Naftovyk-Ukrnafta Okhtyrka,0.02127659574468085,St. Cuthbert Wanderers FC,0.0
+Nairn County FC,0.0,St. Johnstone FC,0.08282740676496098
+Naval 1º de Maio,0.05555555555555555,St. Patrick's Athletic,0.16
+Neftchi Baku,0.11538461538461539,Stabæk Fotball,0.0
+Neftekhimik Nizhnekamsk,0.15151515151515152,Stade Reims,0.07144622991347342
+Neman Grodno,0.0625,Stade Rennais Football Club,0.07987793932866631
+Newcastle United Football Club,0.08778901734104046,Stade brestois 29,0.07957204948177866
+Newport County,0.13414634146341464,Staines Town FC,0.0
+Newtown AFC,0.1,Stal Alchevsk (-2014),0.0
+Nigeria,0.09836065573770492,Stalybridge Celtic,0.0
+Nijmegen Eendracht Combinatie,0.09993979530403371,Stenhousemuir FC,0.125
+Niki Volou,0.0728476821192053,Stevenage FC,0.043478260869565216
+Nooit Opgeven Altijd Doorzetten Aangenaam Door Vermaak En Nuttig Door Ontspanning Combinatie Breda,0.08313349320543566,Stirling Albion FC,0.125
+Nordvest FC,0.5,Stjarnan Gardabaer,0.1509433962264151
+Northampton Town,0.09090909090909091,Stockport County,0.0
+Norwich City,0.07896103896103897,Stoke City,0.0790616854908775
+Nosta Novotroitsk,0.2,Stranraer FC,0.08823529411764706
+Nottingham Forest Football Club,0.0729113924050633,Strathspey Thistle FC,0.0
+Notts County,0.1111111111111111,Struga Trim & Lum,0.0
+Novara Calcio 1908,0.15384615384615385,Strømsgodset IF,0.16666666666666666
+Nyköbing FC,0.047619047619047616,Sudan,0.0625
+Nyva Ternopil,0.26666666666666666,Sumgayit PFC,0.0
+Nyva Vinnytsya,0.14285714285714285,Sunderland Association Football Club,0.0784313725490196
+Nîmes Olympique,0.08477842003853564,Sutton United,0.3333333333333333
+Nörresundby FB,0.23809523809523808,Swansea City,0.08323281061519903
+ODIN '59 Heemskerk,0.2,Swift Hesperange,0.0
+OF Ierapetras,0.0,Swindon Town,0.125
+OFC Oostzaan,0.14285714285714285,Sønderjyske Fodbold,0.09100968188105117
+OFK Olimpik Novi Grad - Sarajevo ,0.0,TOP Oss,0.18
+OJC Rosmalen,0.2,TOV FK Metalist 1925 Kharkiv,0.07105263157894737
+ONS Sneek,0.20454545454545456,TP Mazembe,0.0
+Obolon Kyiv (-2012),0.16666666666666666,TSV 1860 Munich,0.0
+Odds BK,0.08333333333333333,Tamworth FC,0.0
+Odense Boldklub,0.08852832337033874,Tanzania,0.09375
+Odense KS,0.0,Termoli Calcio 1920,1.0
+Oldham Athletic,0.14814814814814814,Ternana Calcio,0.20833333333333334
+Olimpia Savyntsi,0.3333333333333333,The Celtic Football Club,0.09734114465975664
+Olimpik Donetsk,0.08547486033519552,The New Saints,0.17142857142857143
+Olympiakos Syndesmos Filathlon Peiraios,0.0883879338306844,The Spartans FC,0.21428571428571427
+Olympiakos Volou,0.08,Thonon Évian Grand Genève FC,0.07122507122507123
+Olympique Gymnaste Club Nice Côte d'Azur,0.0773186409550046,Thrasyvoulos Fylis,0.0
+Olympique Lyonnais,0.08470081219956904,Thyella Kamariou,0.1111111111111111
+Olympique de Marseille,0.08658516161446994,Tobol Kostanay,0.15789473684210525
+Olímpic Xàtiva,0.0,Tom Tomsk,0.06041335453100159
+Omilos Filathlon Irakliou FC,0.07355371900826446,Torino Calcio,0.08059804090049837
+Omonia Nicosia,0.06711409395973154,Torpedo Kutaisi,0.06666666666666667
+Ontiñena CF,0.2727272727272727,Torpedo Moscow,0.06876790830945559
+Ordabasy Shymkent,0.14285714285714285,Torpedo-BelAZ Zhodino,0.10526315789473684
+Orduspor,0.11146496815286625,Tottenham Hotspur Football Club,0.08808290155440414
+Orihuela CF,0.125,Toulouse Football Club,0.07973124300111982
+Otterup B&IK,0.13333333333333333,Trabzonspor Kulübü,0.08505490415038154
+Oud-Heverlee Leuven,0.08698803914461761,Tranmere Rovers,0.21875
+Ourense CF,0.10344827586206896,Trapani Calcio,0.13793103448275862
+Oxford City,0.0,Tre Fiori FC,0.0
+Oxford United,0.17142857142857143,Tromsø Idrettslag,0.06153846153846154
+PAS Acheron Kanalakiou,0.0,Truro City FC,0.0
+PAS Giannina,0.06642679213949626,Tunisia,0.19230769230769232
+PAS Lamia 1964,0.06363989134652696,Turn- und Sportgemeinschaft 1899 Hoffenheim Fußball-Spielbetriebs,0.10470242468772961
+PASA Irodotos,0.2,Turriff United FC,0.5
+PFC Prykarpattya Ivano-Frankivsk,0.11764705882352941,Tyrnavos 2005,0.10714285714285714
+PFC Zvyagel,0.11764705882352941,Tytan Armyansk (- 2014),0.0
+PFK CSKA Moskva,0.08287795992714025,U Craiova 1948 Club Sportiv SA,0.08333333333333333
+PFK Krylya Sovetov Samara,0.07561929595827901,UC Sampdoria,0.08377082857795023
+PFK Lviv,0.06844741235392321,UCAM Murcia CF,0.16666666666666666
+PFK Shakhtar Sverdlovsk,0.2631578947368421,UCSA Tarasivka,0.3333333333333333
+PFK Stal Kamyanske (-2018),0.07294117647058823,UD Almería,0.09107037256061502
+PFK Sumy (-2019),0.12,UD Las Palmas,0.07904411764705882
+PFK Tambov (-2021),0.09135399673735727,UD Logroñés,0.1
+PGS Kissamikos,0.1346153846153846,UD Melilla,0.25
+PO Fikis,0.0,UD Oliveirense,0.17105263157894737
+PS Kalamata,0.07017543859649122,UD Vilafranquense,0.0
+PSK Dinskaya,0.0,UE Cornellà,0.2222222222222222
+Pafos FC,0.10185185185185185,UE Engordany,0.0
+Paganese Calcio 1926,0.0,UE Llagostera,0.15
+Paide Linnameeskond,0.1,UE Sant Andreu,0.23809523809523808
+Paksi FC,0.11627906976744186,UE Sant Julia,0.0
+Palermo FC,0.08381689232753063,UE Santa Coloma,0.18181818181818182
+Panachaiki GE,0.09649122807017543,US Alessandria Calcio 1912,0.1951219512195122
+Panathinaikos Athlitikos Omilos,0.06908140403286034,US Catanzaro,0.11864406779661017
+Pandurii Targu Jiu (- 2022),0.11627906976744186,US Città di Pontedera,0.25
+Panegialios GS,0.07894736842105263,US Latina Calcio,0.0
+Panelefsiniakos AO,0.30434782608695654,US Livorno 1915,0.07591623036649214
+Panetolikos Agrinio,0.07404692082111437,US Massese 1919,0.0
+Paniliakos Pyrgos,0.0,US Pistoiese 1921,0.0
+Panionios Athens,0.07137573964497042,US Salernitana 1919,0.07760532150776053
+Panserraikos Serres,0.08402489626556017,US Triestina,0.5
+Panthessalonikios Athlitikos Omilos Konstantinoupoliton,0.09041926250210473,Udinese Calcio,0.08216783216783216
+Panthrakikos Komotini,0.07561156412157154,Uganda,0.2
+Paris Football Club,0.09510869565217392,UkrAgroKom Golovkivka,0.0
+Paris Saint-Germain Football Club,0.09657860545690775,Ulsan Hyundai Football Club,0.0975609756097561
+Parma Calcio 1913,0.07772979642196175,Unione Sportiva Cremonese S.p.A.,0.07907907907907907
+Partick Thistle FC,0.08556701030927835,Unione Sportiva Lecce,0.07596685082872928
+Pelister Bitola,0.0,Unione Sportiva Sassuolo Calcio,0.08819926500612495
+Pendikspor,0.07692307692307693,University of Stirling FC,0.21428571428571427
+Penuel Kryvyi Rig,0.3333333333333333,União de Leiria,0.0
+Penya Deportiva Santa Eulalia,0.16666666666666666,Ural Yekaterinburg,0.08019911504424779
+Penybont FC,0.0,Uralets-TS Nizhniy Tagil,0.0
+Peremoga Dnipro,0.0,Urawa Red Diamonds,0.13636363636363635
+Peterborough United,0.10714285714285714,VPK-Agro,0.21428571428571427
+Peterhead FC,0.23529411764705882,VV Capelle,0.125
+Pierikos Katerini,0.17647058823529413,VV De Valk,0.0
+Pisa Sporting Club,0.061611374407582936,VV Hoogeveen,0.2
+Plymouth Argyle,0.08,VV Katwijk,0.0
+Podillya Khmelnytskyi,0.0,VV Noordwijk,0.21052631578947367
+Polissya Stavky,0.1,VV Staphorst,0.2222222222222222
+Pontevedra CF,0.0625,VV UNA Veldhoven,0.2
+Pordenone Calcio,0.3,VVSB Noordwijkerhout,0.3
+Port Vale FC,0.16666666666666666,VVV-Venlo,0.0974914481185861
+Portimonense SC,0.07499033629686896,Vaasan Palloseura,0.14285714285714285
+Portsmouth FC,0.11363636363636363,Valencia Club de Fútbol S. A. D.,0.07921400061406202
+Potenza Calcio,0.0,Valenciennes FC,0.07859078590785908
+Preston North End,0.13095238095238096,Valletta FC,0.23809523809523808
+Preußen Münster,0.1951219512195122,Valmiera FC,0.0
+Prins Hendrik Ende Desespereert Nimmer Combinatie Zwolle,0.09196428571428572,Valur Reykjavík,0.2631578947368421
+Probiy Gorodenka,0.11764705882352941,Vardar Skopje,0.15151515151515152
+Promotora del Club Pachuca S. A. de C. V.,0.07692307692307693,Varese 1910,0.15625
+Proodeftiki Neolea,0.2,Varzim SC,0.16
+Puerto de Vega CF,0.0,Vejle Boldklub,0.10113704368641532
+Puskás Akadémia FC,0.10714285714285714,Veles Moscow,0.0
+Qarabağ FK,0.0947136563876652,Vendsyssel FF,0.10273972602739725
+Queen of the South FC,0.04411764705882353,Venezia FC,0.0752212389380531
+Queen's Park FC,0.125,Verein für Bewegungsspiele Stuttgart 1893,0.0957688338493292
+Queens Park Rangers,0.06790123456790123,Verein für Leibesübungen Wolfsburg,0.0958686440677966
+Quick Boys,0.08333333333333333,Veria NPS,0.06430678466076696
+Qyzyljar Petropavlovsk,1.0,Verona Hellas Football Club,0.08175540209400757
+RAAL La Louvière,0.06209150326797386,VfL Bochum,0.08075709779179811
+RAEC Mons (- 2015),0.10283687943262411,VfL Osnabrück,0.08333333333333333
+RFC Seraing,0.0622154779969651,VfR Aalen,0.09090909090909091
+RFK Akhmat Grozny,0.07338034376377259,Viborg Fodsports Forening,0.08899006622516556
+RKAV Volendam,0.16666666666666666,Vicenza Calcio,0.09090909090909091
+RKC Waalwijk,0.09055944055944055,Videoton FC,0.056451612903225805
+RKS Raków Częstochowa SA,0.08,Viking Fotballklubb,0.10526315789473684
+RKSV Groene Ster,0.2,Viktoriya Sumy,0.0
+RKSV ROHDA Raalte,0.09090909090909091,Villarreal Club de Fútbol S.A.D.,0.07786085825747724
+RKVV Westlandia Naaldwijk,0.1111111111111111,Virtus Entella,0.2692307692307692
+RNK Split,0.0,Virtus Francavilla Calcio,0.0
+RSV Eintracht 1949,0.6666666666666666,Vitesse Arnhem,0.09573292062790184
+RVVH Ridderkerk,0.13636363636363635,Vityaz Krymsk,1.0
+RWD Molenbeek,0.0914826498422713,Vitória Setúbal FC,0.07681515257804279
+RZ Pellets Wolfsberger Athletiksport Club,0.058823529411764705,Vitória Sport Clube,0.07849322694377435
+Rabotnicki Skopje,0.043478260869565216,Volga Nizhniy Novgorod (- 2016),0.08666666666666667
+Racing Club de Lens,0.07292778370686588,Volga Uljanovsk,0.0
+Racing Club de Strasbourg Alsace,0.08065494238932687,Volgar Astrakhan,0.2
+Racing FC Union Luxembourg,0.3333333333333333,Volou Neos Podosferikos Syllogos,0.0787511649580615
+Racing Ferrol,0.09523809523809523,Volyn Lutsk,0.09438943894389439
+Racing Murcia FC (-2024),0.16666666666666666,Vorskla Poltava,0.06677181913774974
+Racing Rioja CF (-2024),0.07692307692307693,Vålerengens Idrettsforening,0.18181818181818182
+Racing Santander,0.060240963855421686,Víkingur Gøta,0.2222222222222222
+Raith Rovers FC,0.14893617021276595,Víkingur Reykjavík,0.09090909090909091
+Raklev GI,0.375,Walsall FC,0.19047619047619047
+Randers Fodbold Club,0.07234042553191489,Watford FC,0.0880503144654088
+Rangers Football Club,0.09329940627650551,West Bromwich Albion,0.07881040892193308
+RasenBallsport Leipzig,0.0956686291000841,West Ham United Football Club,0.08508845829823083
+Rayo Vallecano de Madrid S. A. D.,0.07720144752714113,Weston-super-Mare AFC,0.0
+Reading FC,0.10874704491725769,Whitby Town,0.0
+Real Balompédica Linense,0.15384615384615385,Whitehill Welfare FC,0.0
+Real Betis Balompié S.A.D.,0.08250332005312085,Wick Academy FC,0.5
+Real Club Celta de Vigo S. A. D.,0.07970280310705842,Wigan Athletic,0.10207939508506617
+Real Club Deportivo Mallorca S.A.D.,0.06956819739547636,Wilhelmina '08,0.4
+Real Farma Odesa,0.0625,Willem II Tilburg,0.09120234604105572
+Real Jaén CF,0.11363636363636363,Wisla Kraków,0.13333333333333333
+Real Madrid Club de Fútbol,0.10061208875286917,Woking FC,0.25
+Real Murcia CF,0.13793103448275862,Wolverhampton Wanderers Football Club,0.07840842598010532
+Real Oviedo S.A.D.,0.05011389521640091,Worcester City,0.0
+Real Sociedad de Fútbol S.A.D.,0.08455082374883431,Worksop Town,0.0
+Real Unión Club,0.1,Wrexham AFC,0.05263157894736842
+Real Valladolid CF,0.07441207441207441,Wycombe Wanderers,0.1
+Real Zaragoza,0.09583333333333334,Wydad Casablanca,0.14285714285714285
+Real Ávila CF,0.2,Xäzär Länkäran,0.3333333333333333
+Recreativo Huelva,0.125,Yednist Plysky (-2018),0.0
+Reggina Calcio,0.0,Yellow-Red Koninklijke Voetbalclub Mechelen,0.08411214953271028
+Reial Club Deportiu Espanyol de Barcelona S.A.D.,0.0805735056542811,Yeni Malatyaspor,0.07382169222032936
+Reus FC Reddis,0.07692307692307693,Yeovil Town,0.11764705882352941
+Riga FC,0.05102040816326531,York City,0.0
+Rijnsburgse Boys,0.11666666666666667,Zagłębie Lubin Spółka Akcyjna,0.09090909090909091
+Ringköbing IF,0.0,Zalaegerszegi TE FC,0.0
+Ringsted IF,0.0,Zambia,0.18181818181818182
+Rio Ave Futebol Clube,0.07521296488676502,Zaria Balti,0.0
+Rishöj Boldklub,0.11764705882352941,Zawisza Bydgoszcz,0.09090909090909091
+Rochdale AFC,0.11428571428571428,Zenit Penza,1.0
+Roda JC Kerkrade,0.09225700164744646,Zhemchuzhyna Odesa,1.0
+Rodina Moscow,0.1875,Zimbabwe,0.08333333333333333
+Rosenborg Ballklub,0.09302325581395349,Zira FC,0.0
+Roskilde KFUM,0.36363636363636365,Zirka Kropyvnytskyi,0.07387387387387387
+Ross County FC,0.08666824532322993,Zorkiy Krasnogorsk,0.0
+Rostocker FC 1895,0.45454545454545453,Zvezda Ryazan,0.09090909090909091
+Rot-Weiss Essen,0.14814814814814814,Zvezda St. Petersburg,0.0
+Rot-Weiß Erfurt,0.07692307692307693,Çaykur Rizespor Kulübü,0.09047379032258064
+Rot-Weiß Oberhausen,0.0,ÍBV Vestmannaeyjar,0.0
+Rotherham United,0.16666666666666666,Östersunds FK,0.09836065573770492
+Rothes FC,0.0,Újpest FC,0.35714285714285715
+Rotor Volgograd,0.061488673139158574,Ümraniyespor,0.10344827586206896
+Rovaniemen Palloseura,0.13636363636363635,İstanbul Başakşehir Futbol Kulübü,0.07633736821554081
+Royal Antwerp Football Club,0.08209417596034696,"Футбольный клуб ""Локомотив"" Москва",0.08511043412033512
+Royal Charleroi Sporting Club,0.07335640138408304,,
+Royal Excel Mouscron (-2022),0.08708560118753092,,
+Royal Sporting Club Anderlecht,0.08778774873195475,,
+Royal Standard Club de Liège,0.08041587099511988,,
+Royale Union Saint-Gilloise,0.07666015625,,
+Rubikon Kyiv,0.0,,
+Rubin 2 Kazan,0.0,,
+Ruch Chorzow,0.05263157894736842,,
+Rudar Pljevlja,0.5,,
+S. A. F. Botafogo,0.05,,
+SC Bastia,0.06925207756232687,,
+SC Beira-Mar,0.0744047619047619,,
+SC Cambuur Leeuwarden,0.08649789029535865,,
+SC Covilhã,0.08035714285714286,,
+SC Dinamo 1948 SA,0.043478260869565216,,
+SC Dnipro-1,0.08987915407854985,,
+SC Farense,0.07100085543199315,,
+SC Fortuna Köln,0.09090909090909091,,
+SC Fotbal Club FCSB SA,0.09012875536480687,,
+SC Freamunde,0.125,,
+SC Genemuiden,0.18181818181818182,,
+SC Gjilani,0.0,,
+SC Hauenstein,0.18181818181818182,,
+SC Korosten Agro-Nyva,0.23076923076923078,,
+SC Metalurg Zaporizhya,0.0,,
+SC Olhanense,0.07547169811320754,,
+SC Paderborn 07,0.11702127659574468,,
+SC União Torreense,0.07142857142857142,,
+SC Verl,0.09090909090909091,,
+SC Victoria Hamburg,0.16666666666666666,,
+SC Vilkhivtsi (Zakarpattya Oblast),0.0,,
+SC Weiche Flensburg 08,0.4444444444444444,,
+SD Almazán,0.08333333333333333,,
+SD Amorebieta,0.1,,
+SD Beasain,0.0,,
+SD Compostela,0.0,,
+SD Eibar,0.07785714285714286,,
+SD Ejea,0.2,,
+SD Formentera,0.16666666666666666,,
+SD Huesca,0.07674418604651163,,
+SD Leioa,0.28,,
+SD Logroñés,0.16666666666666666,,
+SD Negreira,0.2222222222222222,,
+SD Ponferradina,0.07547169811320754,,
+SD Solares-Medio Cudeyo,0.0,,
+SD Tarazona,0.0,,
+SDC Putten,0.23076923076923078,,
+SF Baumberg,0.5,,
+SG Aumund-Vegesack,0.4444444444444444,,
+SG Dynamo Dresden,0.08771929824561403,,
+SG Sonnenhof Großaspach,0.25,,
+SJK Seinäjoki,0.0,,
+SK Beveren,0.08103061986557132,,
+SK Poltava,0.09507042253521127,,
+"SK Sigma Olomouc, a.s.",0.09090909090909091,,
+"SK Slavia Praha, a.s.",0.06564551422319474,,
+SK Tavriya Simferopol ( - 2022),0.08680555555555555,,
+SKA Khabarovsk,0.09285714285714286,,
+SKA Rostov-na-Donu,1.0,,
+SKK Demnya,0.25,,
+SKN St. Pölten,0.2222222222222222,,
+SM Caen,0.07534626038781163,,
+SP Tre Penne,1.0,,
+SPAL,0.08920985556499575,,
+SS Juve Stabia ,0.13333333333333333,,
+SS Monopoli 1966,0.0,,
+SS Virtus Lanciano,0.07692307692307693,,
+SSV Jahn Regensburg,0.09090909090909091,,
+SSV Ulm 1846,0.1111111111111111,,
+SV 07 Elversberg,0.136986301369863,,
+SV Alemannia Waldalgesheim,0.1111111111111111,,
+SV Atlas Delmenhorst,0.22727272727272727,,
+SV Babelsberg 03,0.11538461538461539,,
+SV Darmstadt 98,0.09888059701492537,,
+SV Deltasport Vlaardingen,0.125,,
+SV Drochtersen/Assel,0.13793103448275862,,
+SV Eichede,0.0,,
+SV Eintracht Trier 05,0.2,,
+SV Falkensee/Finkenkrug,0.2,,
+SV Hemelingen,0.42857142857142855,,
+SV Linx,0.14285714285714285,,
+SV Lippstadt 08,0.375,,
+SV Meppen,0.05555555555555555,,
+SV Oberachern,0.15,,
+SV Oss '20,0.0,,
+SV Roßbach/Verscheid,0.1111111111111111,,
+SV Rödinghausen,0.1,,
+SV Sandhausen,0.16666666666666666,,
+SV Schott Jena,0.3,,
+SV Spakenburg,0.20454545454545456,,
+SV Urk,0.125,,
+SV Wacker Burghausen,0.09090909090909091,,
+SV Waldhof Mannheim,0.08571428571428572,,
+SV Wehen Wiesbaden,0.2,,
+SV Wilhelmshaven,0.22727272727272727,,
+SVV Scheveningen,0.18181818181818182,,
+Sabah FK,0.0,,
+Saedding/Guldager IF,1.0,,
+Saint Mirren Football Club,0.0765788165091994,,
+Sakhalin Yuzhno-Sakhalinsk,0.16666666666666666,,
+Salamanca CF UDS,0.36363636363636365,,
+Salford City,0.16666666666666666,,
+Salyut Belgorod,0.041666666666666664,,
+Samsunspor,0.05636208368915457,,
+San Tirso SD,0.07692307692307693,,
+Sanfrecce Hiroshima,0.0,,
+Sarpsborg 08 Fotballforening,0.14634146341463414,,
+Scarborough Athletic,0.0,,
+Scunthorpe United,0.14285714285714285,,
+Seattle Sounders FC,0.12121212121212122,,
+Senegal,0.07042253521126761,,
+Sepsi OSK Sf. Gheorghe,0.3333333333333333,,
+Servette Football Club 1890 SA,0.11188811188811189,,
+Sestao River,0.09375,,
+Sevilla Fútbol Club S.A.D.,0.08546154943643887,,
+Shakhter Karaganda,0.0,,
+Shakhter Soligorsk,0.06666666666666667,,
+Shamrock Rovers,0.09090909090909091,,
+Sheffield United,0.08273667462211615,,
+Sheffield Wednesday,0.07246376811594203,,
+Shelbourne FC,0.14285714285714285,,
+Sheppey United,1.0,,
+Shinnik Yaroslavl,0.06666666666666667,,
+Shkendija Tetovo,0.1095890410958904,,
+Shrewsbury Town,0.08771929824561403,,
+Sibir Novosibirsk (- 2019),0.09523809523809523,,
+Siena FC,0.05825242718446602,,
+Sileks Kratovo,0.5,,
+Silkeborg Idrætsforening,0.08789996322177271,,
+Sivasspor,0.07650765076507651,,
+Skala 1911 Stryi,0.0,,
+Skive IK,0.1951219512195122,,
+Skonto Riga (- 2016),0.16666666666666666,,
+Skovshoved IF,0.0,,
+Slagelse B&I,0.2727272727272727,,
+Slask Wroclaw,0.18032786885245902,,
+Slavia Sofia,0.0,,
+Slavutych Cherkasy,0.13333333333333333,,
+Sliema Wanderers,0.0,,
+Sligo Rovers,0.1,,
+Slough Town,0.0,,
+Slovan Bratislava,0.15311004784688995,,
+Smena Komsomolsk-na-Amure,0.0,,
+Sociedade Esportiva Palmeiras,0.023809523809523808,,
+Società Sportiva Calcio Napoli,0.09376754632229085,,
+Società Sportiva Lazio S.p.A.,0.08923346986541837,,
+Sokol Saratov,0.17647058823529413,,
+Solihull Moors,0.3333333333333333,,
+Solröd FC,0.46153846153846156,,
+South Africa,0.0,,
+Southampton FC,0.09143091430914309,,
+Southend United,0.08333333333333333,,
+Southport FC,0.0,,
+SpVgg Bayreuth,0.4444444444444444,,
+SpVgg Greuther Fürth,0.07814761215629522,,
+SpVgg Unterhaching,0.10526315789473684,,
+Sparta Nijkerk,0.0,,
+Sparta Rotterdam,0.09277403551745254,,
+Spartak Nalchik,0.13953488372093023,,
+Spartak Tambov (-2014),1.0,,
+Spartak Trnava,0.10975609756097561,,
+Spartak Vladikavkaz (-2020),0.07017543859649122,,
+Spezia Calcio,0.07573415765069552,,
+Sport Club Corinthians Paulista,0.0,,
+Sport Lisboa e Benfica,0.09240635475878152,,
+Sport-Club Freiburg,0.09027237354085603,,
+Sportclub Heerenveen,0.09973593337395897,,
+Sportclub Rheindorf Altach,0.029411764705882353,,
+Sportclub Telstar,0.1100244498777506,,
+Sportfreunde Dorfmerkingen,0.25,,
+Sportfreunde Lotte,0.15789473684210525,,
+Sporting Clube de Braga,0.09331651954602774,,
+Sporting Clube de Portugal,0.08644094242471524,,
+Sporting Gijón,0.09523809523809523,,
+Sportklub Puntigamer Sturm Graz,0.07079646017699115,,
+Sportklub Rapid,0.08441558441558442,,
+Sportlust '46 Woerden,0.16666666666666666,,
+Sportsklubben Brann,0.07407407407407407,,
+Sportverein Werder Bremen von 1899,0.09112709832134293,,
+Sportvereniging Zulte Waregem,0.10368602492707504,,
+St Joseph's FC,0.3333333333333333,,
+St. Johnstone FC,0.07162360848561226,,
+St. Patrick's Athletic,0.09090909090909091,,
+Stabæk Fotball,0.0,,
+Stade Reims,0.07379444715051145,,
+Stade Rennais Football Club,0.08046184376691322,,
+Stade brestois 29,0.08152531229454306,,
+Stal Alchevsk (-2014),0.18181818181818182,,
+Stenhousemuir FC,0.10638297872340426,,
+Stevenage FC,0.2631578947368421,,
+Stirling Albion FC,0.1111111111111111,,
+Stjarnan Gardabaer,0.2222222222222222,,
+Stockport County,0.14285714285714285,,
+Stoke City,0.07295221843003413,,
+Stranraer FC,0.1276595744680851,,
+Strogino Moscow,0.0,,
+Stroitel Kamensk-Shakhtinskiy,0.0,,
+Strømsgodset IF,0.14285714285714285,,
+Stuttgarter Kickers,0.13793103448275862,,
+Sudan,0.16666666666666666,,
+Sumgayit PFC,0.0,,
+Sundby Boldklub,0.23076923076923078,,
+Sunderland Association Football Club,0.06802426343154246,,
+Sutton United,0.16666666666666666,,
+Svebölle BI,0.4117647058823529,,
+Svendborg fB - Oure FA,0.0,,
+Swansea City,0.08597285067873303,,
+Swift Hesperange,0.0,,
+Swindon Town,0.09090909090909091,,
+Syzran-2003,0.14285714285714285,,
+Sønderjyske Fodbold,0.0885208452312964,,
+TOP Oss,0.07692307692307693,,
+TOV FK Metalist 1925 Kharkiv,0.06689536878216124,,
+TSG Balingen,0.09090909090909091,,
+TSG Neustrelitz,0.07142857142857142,,
+TST Fodbold,0.3076923076923077,,
+TSV 1860 Munich,0.08620689655172414,,
+TSV Havelse,0.21052631578947367,,
+TSV Schott Mainz,0.5714285714285714,,
+TSV Steinbach Haiger,0.07142857142857142,,
+Tamworth FC,0.07142857142857142,,
+Tanzania,0.2,,
+Tarup-Paarup IF,0.18181818181818182,,
+Tekstilshchik Ivanovo,0.0,,
+Temp Barnaul,0.0,,
+Ternana Calcio,0.2857142857142857,,
+Terrassa FC,0.11764705882352941,,
+The Celtic Football Club,0.09989453066144342,,
+The New Saints,0.08108108108108109,,
+The Spartans FC,0.15384615384615385,,
+Thisted FC,0.11864406779661017,,
+Thonon Évian Grand Genève FC,0.07853881278538813,,
+Thrasyvoulos Fylis,0.1111111111111111,,
+Thyella Kamariou,0.42857142857142855,,
+Tilykratis Lefkadas,0.0,,
+Tobol Kostanay,0.0,,
+Tolosa CF,0.16666666666666666,,
+Tom Tomsk,0.07894736842105263,,
+Torino Calcio,0.08158746380514392,,
+Torpedo Kutaisi,0.10526315789473684,,
+Torpedo Moscow,0.07010014306151645,,
+Torpedo Vladimir,0.1111111111111111,,
+Torpedo-BelAZ Zhodino,0.13043478260869565,,
+Torquay United,0.0,,
+Torrent CF,0.14285714285714285,,
+Tottenham Hotspur Football Club,0.09090909090909091,,
+Toulouse Football Club,0.08089734874235215,,
+Trabzonspor Kulübü,0.0842477217779431,,
+Tranmere Rovers,0.2222222222222222,,
+Trapani Calcio,0.0,,
+Tre Fiori FC,0.0,,
+Tromsø Idrettslag,0.06060606060606061,,
+TuS Bersenbrück,0.4444444444444444,,
+TuS Dassendorf,0.0,,
+TuS Erndtebrück,0.2222222222222222,,
+TuS Koblenz,0.0,,
+TuS Makkabi Berlin,0.3333333333333333,,
+Tune IF,0.22727272727272727,,
+Tunisia,0.2,,
+Turn- und Sportgemeinschaft 1899 Hoffenheim Fußball-Spielbetriebs,0.10145750520537573,,
+Turégano CF,0.08333333333333333,,
+Tynecastle FC,1.0,,
+Tyrnavos 2005,0.13333333333333333,,
+Türkgücü München,0.0,,
+U Craiova 1948 Club Sportiv SA,0.10576923076923077,,
+UB Conquense,0.0,,
+UC Sampdoria,0.08872213639373207,,
+UCAM Murcia CF,0.08,,
+UCSA Tarasivka,0.2727272727272727,,
+UD Almería,0.08200589970501475,,
+UD Alzira,0.2,,
+UD Barbadás,0.1,,
+UD Barbastro,0.07317073170731707,,
+UD Ibiza,0.06666666666666667,,
+UD Las Palmas,0.07681498829039812,,
+UD Llanera,0.23529411764705882,,
+UD Logroñés,0.046875,,
+UD Los Garres,0.1,,
+UD Maracena,0.4,,
+UD Melilla,0.17391304347826086,,
+UD Mutilvera,0.21428571428571427,,
+UD Oliveirense,0.047619047619047616,,
+UD Poblense,0.23076923076923078,,
+UD San Pedro,0.2857142857142857,,
+UD San Sebastián de los Reyes,0.09090909090909091,,
+UD Tamaraceite,0.0,,
+UD Tomares,0.375,,
+UD Vilafranquense,0.05263157894736842,,
+UE Cornellà,0.07407407407407407,,
+UE Engordany,0.0,,
+UE Llagostera,0.1111111111111111,,
+UE Olot,0.17391304347826086,,
+UE Rubí,0.07142857142857142,,
+UE Sant Andreu,0.17777777777777778,,
+UE Sant Julia,0.0,,
+UE Santa Coloma,0.20833333333333334,,
+UE Vic,0.07692307692307693,,
+UM Escobedo,0.3,,
+US Alessandria Calcio 1912,0.0,,
+US Grosseto FC,0.5,,
+US Latina Calcio,0.0,,
+US Livorno 1915,0.08418367346938775,,
+US Salernitana 1919,0.08392715756136183,,
+USC Paloma Hamburg,0.4,,
+USV Hercules,0.2413793103448276,,
+Udinese Calcio,0.08233869572738281,,
+Uganda,0.17647058823529413,,
+UkrAgroKom Golovkivka,0.1111111111111111,,
+Ulsan Hyundai Football Club,0.0,,
+Unami CP,0.2857142857142857,,
+Unione Sportiva Cremonese S.p.A.,0.083986562150056,,
+Unione Sportiva Lecce,0.07380952380952381,,
+Unione Sportiva Sassuolo Calcio,0.0874897792313982,,
+Unionistas CF,0.12244897959183673,,
+University of Stirling FC,0.0,,
+Ural Yekaterinburg,0.07755775577557755,,
+Urawa Red Diamonds,0.1111111111111111,,
+Utebo FC,0.3333333333333333,,
+VPK-Agro,0.11764705882352941,,
+VSG Altglienicke,0.3333333333333333,,
+VSK Aarhus,0.11842105263157894,,
+VV Capelle,0.17142857142857143,,
+VV DOVO Veenendaal,0.23076923076923078,,
+VV De Meern,0.4,,
+VV Dongen,0.1111111111111111,,
+VV Gemert,0.12903225806451613,,
+VV IJsselmeervogels,0.14893617021276595,,
+VV Katwijk,0.17391304347826086,,
+VV Kolping Boys Oudorp,0.25,,
+VV Noordwijk,0.047619047619047616,,
+VV SWZ Sneek,0.2857142857142857,,
+VV Smitshoek Barendrecht,0.2222222222222222,,
+VV Staphorst,0.0,,
+VV SteDoCo,0.25,,
+VV WKE Emmen,0.3,,
+VVSB Noordwijkerhout,0.18181818181818182,,
+VVV-Venlo,0.10771113831089352,,
+Vaasan Palloseura,0.0,,
+Valencia Club de Fútbol S. A. D.,0.08216783216783216,,
+Valenciennes FC,0.0697350069735007,,
+Valletta FC,0.07142857142857142,,
+Valmiera FC,0.5,,
+Valur Reykjavík,0.16216216216216217,,
+Vanlöse IF,0.1,,
+Vardar Skopje,0.140625,,
+Varde IF,0.3157894736842105,,
+Varese 1910,0.0,,
+Varzim SC,0.08695652173913043,,
+Vatanspor ,0.375,,
+Vejgaard B,0.1875,,
+Vejlby-Risskov Idraetsklub,0.0,,
+Vejle Boldklub,0.09133333333333334,,
+Vejle Boldklub Kolding,0.07692307692307693,,
+Velarde Camargo CF,0.1,,
+Veles Moscow,0.11538461538461539,,
+Vendsyssel FF,0.10109289617486339,,
+Venezia FC,0.08391608391608392,,
+Verein für Bewegungsspiele Stuttgart 1893,0.09165097300690521,,
+Verein für Leibesübungen Wolfsburg,0.08948915839764793,,
+Veria NPS,0.07692307692307693,,
+Verona Hellas Football Club,0.08166888592987129,,
+VfB Eichstätt,0.3333333333333333,,
+VfB Lübeck,0.20833333333333334,,
+VfL Bochum,0.08606811145510836,,
+VfL Osnabrück,0.1346153846153846,,
+VfR Aalen,0.10714285714285714,,
+VfR Neumünster,0.0,,
+VfR Wormatia Worms,0.375,,
+Viborg Fodsports Forening,0.09968985378821445,,
+Viby IF,0.14634146341463414,,
+Vicenza Calcio,0.0,,
+Victoria CF,0.8333333333333334,,
+Videoton FC,0.06382978723404255,,
+Viking Fotballklubb,0.2037037037037037,,
+Viktoriya Sumy,0.1,,
+Villarreal Club de Fútbol S.A.D.,0.0886205136928049,,
+Virtus Entella,0.25,,
+Vitesse Arnhem,0.09474885844748858,,
+Vityaz Podolsk,0.0,,
+Vitória Setúbal FC,0.07439748515543136,,
+Vitória Sport Clube,0.08160941355095844,,
+Volga Nizhniy Novgorod (- 2016),0.08843537414965986,,
+Volga Uljanovsk,0.06666666666666667,,
+Volga-1908 Tver (-2017),0.1,,
+Volgar Astrakhan,0.15789473684210525,,
+Volna Kovernino,1.0,,
+Volou Neos Podosferikos Syllogos,0.07823285780027611,,
+Volyn Lutsk,0.07557354925775979,,
+Vordingborg IF,0.0,,
+Vorskla Poltava,0.07718027305656172,,
+Vyzas Megaron,0.0,,
+Vålerengens Idrettsforening,0.0,,
+Víkingur Gøta,0.15384615384615385,,
+Víkingur Reykjavík,0.043478260869565216,,
+Walsall FC,0.15,,
+Watford FC,0.08941684665226782,,
+Welling United,0.0,,
+West Bromwich Albion,0.08936484490398819,,
+West Ham United Football Club,0.09018105849582173,,
+Weston-super-Mare AFC,0.0,,
+Wigan Athletic,0.1028225806451613,,
+Wigtown & Bladnoch FC,0.0,,
+Willem II Tilburg,0.09006928406466513,,
+Wisla Kraków,0.3076923076923077,,
+Woking FC,0.0,,
+Wolverhampton Wanderers Football Club,0.0795964125560538,,
+Worcester City,0.0,,
+Wrexham AFC,0.15555555555555556,,
+Wuppertaler SV,0.1,,
+Wycombe Wanderers,0.13333333333333333,,
+Wydad Casablanca,0.2,,
+Würzburger Kickers,0.09836065573770492,,
+Xerez CD,0.0,,
+Xerez Deportivo FC,0.5,,
+XerxesDZB,0.1111111111111111,,
+Xäzär Länkäran,0.0,,
+Yeclano Deportivo,0.20833333333333334,,
+Yellow-Red Koninklijke Voetbalclub Mechelen,0.08920899671468284,,
+Yeni Malatyaspor,0.08180778032036613,,
+Yeovil Town,0.15625,,
+Young Boys FD,0.15384615384615385,,
+ZFC Meuselwitz,0.0,,
+Zagłębie Lubin Spółka Akcyjna,0.1111111111111111,,
+Zalaegerszegi TE FC,0.0,,
+Zambia,0.047619047619047616,,
+Zamora CF,0.16666666666666666,,
+Zaria Balti,0.0,,
+Zawisza Bydgoszcz,0.08333333333333333,,
+Zenit Irkutsk,0.15384615384615385,,
+Zenit Izhevsk,0.17391304347826086,,
+Zenit Penza,0.0,,
+Zhemchuzhyna Odesa,0.043478260869565216,,
+Zhemchuzhyna Yalta (- 2014),0.125,,
+Zimbabwe,0.2,,
+Zira FC,0.1111111111111111,,
+Zirka Kropyvnytskyi,0.06735751295336788,,
+Znamya Noginsk,0.2608695652173913,,
+Znamya Truda Orekhovo-Zuevo,0.5,,
+Zvezda Perm,0.09090909090909091,,
+Zvezda Ryazan,0.1,,
+Zvezda St. Petersburg,0.13333333333333333,,
+Águilas FC,1.0,,
+Çaykur Rizespor Kulübü,0.08303975842979366,,
+ÍBV Vestmannaeyjar,0.0,,
+Östersunds FK,0.03225806451612903,,
+Újpest FC,0.21428571428571427,,
+Ümraniyespor,0.07435897435897436,,
+İstanbul Başakşehir Futbol Kulübü,0.08470911949685535,,
+"Футбольный клуб ""Локомотив"" Москва",0.0799618320610687,,

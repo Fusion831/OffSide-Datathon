@@ -1,0 +1,4 @@
+field,unique_train,unique_test,both,pct_test_in_train
+competition_type,5,5,5,1.0
+country_name,14,14,14,1.0
+confederation,2,2,2,1.0

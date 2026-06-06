@@ -1,0 +1,2 @@
+unique_players_train,median_appearances,mean_appearances,q25,q75,top_1pct_cutoff,top_1pct_fraction,top_5pct_cutoff,top_5pct_fraction,top_9pct_cutoff,top_9pct_fraction
+27862,22.0,47.36964324169119,5.0,65.0,275.3899999999994,0.010013638647620416,180.0,0.050319431483741295,132.0,0.1001004952982557

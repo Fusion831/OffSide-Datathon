@@ -1,0 +1,2 @@
+unique_clubs_train,unique_clubs_test,clubs_in_both,pct_test_clubs_in_train
+1982,1840,1784,0.9695652173913043
