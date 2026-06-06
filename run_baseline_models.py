@@ -40,6 +40,7 @@ for c in cat_cols:
         X_lgb[c] = X_lgb[c].astype('category')
 
 # We'll run only LightGBM here to avoid rerunning CatBoost
+import lightgbm as lgb
 from lightgbm import LGBMClassifier
 
 def run_lgb_experiment(n_splits=5, random_state=42):
@@ -52,7 +53,7 @@ def run_lgb_experiment(n_splits=5, random_state=42):
         y_tr, y_val = y.iloc[tr_idx], y.iloc[val_idx]
 
         gbm = LGBMClassifier(n_estimators=1000, learning_rate=0.05, num_leaves=31, random_state=random_state)
-        gbm.fit(X_tr, y_tr, eval_set=[(X_val, y_val)], eval_metric='average_precision', early_stopping_rounds=100, verbose=100)
+        gbm.fit(X_tr, y_tr, eval_set=[(X_val, y_val)], eval_metric='average_precision', callbacks=[lgb.early_stopping(100), lgb.log_evaluation(100)])
         p = gbm.predict_proba(X_val)[:, 1]
         ap = average_precision_score(y_val, p)
         lgbfold_scores.append(ap)
