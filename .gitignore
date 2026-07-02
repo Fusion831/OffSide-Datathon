@@ -1,29 +1,45 @@
-# Byte-compiled / optimized / DLL files
+# ── Python ──────────────────────────────────────────────────────────
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.egg-info/
+dist/
+build/
 
-# Virtual Environment
+# ── Virtual Environments ─────────────────────────────────────────────
 venv/
 .venv/
 env/
 
-# Jupyter Notebook checkpoints
+# ── Jupyter ──────────────────────────────────────────────────────────
 .ipynb_checkpoints/
 
-# CatBoost output directories
+# ── CatBoost training artifacts ──────────────────────────────────────
 catboost_info/
 
-# Large Model Files
+# ── Trained model binaries ───────────────────────────────────────────
 *.cbm
 *.pkl
 *.joblib
 
-# Competition Data & Submissions
+# ── Competition data (not redistributable) ───────────────────────────
 data/
+
+# ── Large CSVs (competition data & generated outputs) ────────────────
 *.csv
-artifacts/*.csv
-artifacts/**/*.csv
+!docs/data_dictionary.csv
+!docs/feature_catalog.csv
+
+# ── Submission files ─────────────────────────────────────────────────
 candidate_*_submission.csv
 submission.csv
+artifacts/candidate_*.csv
+artifacts/raw_baseline*.csv
+artifacts/sample_submission*.csv
+
+# ── OS / Editor ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
