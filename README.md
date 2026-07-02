@@ -157,6 +157,25 @@ A 4-tier audit system was implemented in the final prediction scripts:
 
 ---
 
+## Visualizations
+
+### 1. Feature Importance Plot
+Horizontal bar chart showing the relative gain (importance) of the top features used in the baseline model. Advanced football metrics like `sub_position` and expected goals (`avg_xG`) are among the most critical signals.
+
+![LightGBM Feature Importance](images/feature_importance.png)
+
+### 2. Target Rate by Position
+Scoring probability distribution across different roles, illustrating the highly imbalanced nature of the dataset and the strong predictive power of position groupings.
+
+![Target Scoring Rate by Position](images/target_rate_by_position.png)
+
+### 3. Missingness & Target Rate Correlation
+Analysis of missing data across top features. The line chart indicates that when these advanced metrics are missing, the target scoring rate deviates significantly from the 8.54% global baseline, showing that missingness itself carries informative signal.
+
+![Missingness Analysis](images/missingness_analysis.png)
+
+---
+
 ## Repository Structure
 
 ```
